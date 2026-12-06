@@ -7,8 +7,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: github-pages
@@ -39,22 +37,50 @@ jobs:
       - name: Build web book
         run: python -m pretext build web
 
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
           path: output/web
 
   deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
+    permissions:
+      contents: write
+      pages: write
 
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Check out the Pages publishing branch
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: published
+
+      - name: Download the built book
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: book-artifact
+
+      - name: Publish the book to gh-pages
+        run: |
+          tar -xf book-artifact/artifact.tar -C published
+          test -s published/num-counting.html
+          test -s published/first-steps-quadratic-equations.html
+          git -C published config user.name "github-actions[bot]"
+          git -C published config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C published add --all
+          if ! git -C published diff --cached --quiet; then
+            git -C published commit -m "Publish First Steps in Maths from ${GITHUB_SHA:0:8}"
+            git -C published push origin HEAD:gh-pages
+          fi
+
+      - name: Build the site from its publishing branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          published_sha=$(git -C published rev-parse HEAD)
+          latest_build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq .commit)
+          if [ "$latest_build" != "$published_sha" ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          fi
