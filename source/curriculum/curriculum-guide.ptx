@@ -2,23 +2,20 @@
 <part xml:id="curriculum-guide" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Learning Map</title>
 
-  <introduction>
-    <p>
-      All Junior Cycle Mathematics learning outcomes are listed here.
-      Throughout the book, coloured badges link back to these outcomes.
-      Click any badge to see what it means in plain language alongside the official wording.
-    </p>
-    <p>
-      HL items are Higher Level only. OL items appear on both Ordinary and Higher Level.
-    </p>
-  </introduction>
-
   <!-- ============================================================ -->
   <!-- UNIFYING STRAND -->
   <!-- ============================================================ -->
   <chapter xml:id="lo-unifying">
     <title>Unifying Strand</title>
     <introduction>
+      <p>
+        All Junior Cycle Mathematics learning outcomes are listed here.
+        Throughout the book, coloured badges link back to these outcomes.
+        Click any badge to see what it means in plain language alongside the official wording.
+      </p>
+      <p>
+        HL items are Higher Level only. OL items appear on both Ordinary and Higher Level.
+      </p>
       <p>These outcomes apply across all four content strands. They describe how you think, reason, and communicate mathematically.</p>
     </introduction>
 
