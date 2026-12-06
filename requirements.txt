@@ -1,4 +1,2 @@
-# This file was automatically generated with PreTeXt 2.36.0.
-pretext == 2.36.0
-# PreTeXt 2.36 stylesheets import local XML parameter entities.
-lxml == 6.1.1
+# Publisher for the Junior Cycle PreTeXt book.
+pretext == 2.58.0
