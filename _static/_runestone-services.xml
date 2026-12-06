@@ -1,14 +1,13 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <all>
-	<js type="list">
-		<item type="str">prefix-runtime.ce7e0a2163cb330f.bundle.js</item>
-		<item type="str">prefix-713.de0ab26248766350.bundle.js</item>
-		<item type="str">prefix-runestone.f4a2ffb04bb978bb.bundle.js</item>
-	</js>
-	<css type="list">
-		<item type="str">prefix-713.f43ced6a6134ea74.css</item>
-		<item type="str">prefix-runestone.87414d180ebeebd6.css</item>
-	</css>
-	<cdn-url type="str">https://runestone.academy/cdn/runestone/</cdn-url>
-	<version type="str">8.0.0</version>
+  <js type="list">
+    <item type="str">prefix-runtime.a0088f9add41fca6.bundle.js</item>
+    <item type="str">prefix-23.7d27cb317c36911a.bundle.js</item>
+    <item type="str">prefix-runestone.c97e392d8ab1b208.bundle.js</item>
+  </js>
+  <css type="list">
+    <item type="str">prefix-runestone.52ceae47a9e6e8ed.css</item>
+  </css>
+  <cdn-url type="str">https://runestone.academy/cdn/runestone/</cdn-url>
+  <version type="str">8.4.5</version>
 </all>
