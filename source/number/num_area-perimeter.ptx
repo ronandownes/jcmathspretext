@@ -2,14 +2,6 @@
 <section xml:id="num-area-perimeter">
   <title>Perimeter and Area</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-n-21" /> — Perimeter and area of plane figures</li>
-      <li><xref ref="lo-n-22" /> — Composite areas</li>
-    </ul>
-  </objectives>
-
   <p>The key formulae for area and perimeter:</p>
   <ul>
     <li>Rectangle: Area <m>= lw</m>, Perimeter <m>= 2(l+w)</m></li>

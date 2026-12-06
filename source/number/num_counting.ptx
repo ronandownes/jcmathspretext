@@ -1,21 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <section xml:id="num-counting">
-  <title>Counting and Natural Numbers</title>
-
-  <p>
-    Natural numbers are the numbers we use for counting: 1, 2, 3, 4, 5, ...
-  </p>
-  <p>
-    The question of whether 0 is a natural number is interesting.
-    Historically, counting started at 1. But in modern mathematics, including 0 is often convenient.
-  </p>
-  <p>
-    Some mathematicians write: <m>\mathbb{N} = \{1, 2, 3, \ldots\}</m>
-  </p>
-  <p>
-    Others write: <m>\mathbb{N} = \{0, 1, 2, 3, \ldots\}</m>
-  </p>
-  <p>
-    Both are used. In this book, we will use the second version because 0 appears naturally in many situations.
-  </p>
+  <title>Nine potatoes for dinner</title>
+  <p>One whole potato is on the table. We need nine for dinner.
+    How many times will you have to add one?</p>
+  <interactive xml:id="nine-potatoes-game" iframe="Nine-potatoes.html" width="100%" aspect="1.7:1">
+    <static><image source="potatoes-and-dots.png" width="93%"><description><p>One whole potato on the table and one dot on the page.</p></description></image></static>
+  </interactive>
+  <assemblage xml:id="one-is-our-unit">
+    <title>One is our unit</title>
+    <p>We single out the first potato. It gives us <m>1</m>. Here, one unit is one whole potato.
+      One dot on the page stands for that potato.</p>
+    <p>Start with one. Add one to get the next counting number. Repeat that step
+      and you can reach any counting number you name.</p>
+  </assemblage>
+  <p>For a full-screen game, <url href="external/Nine-potatoes.html">open the counter</url>.
+    You can also <url href="external/Nine-potatoes.ggb">open it in GeoGebra Classic</url>.</p>
+  <exercise xml:id="ex-counting-two-changes">
+    <statement><p>There are nine potatoes but you only added eight.
+      Where did the other one come from? If you wanted a hundred potatoes,
+      how many would you have to add to the first one?</p></statement>
+    <solution><p>The first potato was there before you started adding.
+      One plus eight gives nine. Starting with one, you need ninety-nine additions to reach a hundred.</p></solution>
+  </exercise>
+  <p>Move the dots. Can you convince a partner that the count stayed the same without
+    counting again? Match each potato to one dot and see whether anything is left over.</p>
+  <poem xml:id="one-potato-rhyme">
+    <title>A counting-out rhyme</title>
+    <stanza><line>One potato, two potato, three potato, four</line>
+      <line>Five potato, six potato, seven potato, more.</line></stanza>
+  </poem>
 </section>

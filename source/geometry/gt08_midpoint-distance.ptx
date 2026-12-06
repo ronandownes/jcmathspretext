@@ -2,14 +2,6 @@
 <section xml:id="gt-midpoint-distance">
   <title>Midpoint and Distance</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-gt-14" /> — Midpoint of a segment</li>
-      <li><xref ref="lo-gt-15" /> — Distance between two points</li>
-    </ul>
-  </objectives>
-
   <p>
     The <term>midpoint</term> of the segment from <m>A(x_1, y_1)</m> to <m>B(x_2, y_2)</m> is:
     <me>M = \left(\frac{x_1 + x_2}{2},\ \frac{y_1 + y_2}{2}\right)</me>

@@ -2,14 +2,6 @@
 <section xml:id="num-percentages">
   <title>Percentages, Profit, Loss, and VAT</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-n-10" /> — Calculate percentages</li>
-      <li><xref ref="lo-n-11" /> — Profit, loss, discount, VAT</li>
-    </ul>
-  </objectives>
-
   <p>
     A percentage is a fraction out of 100: <m>35\% = \dfrac{35}{100} = 0.35</m>.
   </p>

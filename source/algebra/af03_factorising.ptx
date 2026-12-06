@@ -2,14 +2,6 @@
 <section xml:id="af-factorising">
   <title>Factorising</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-af-6" /> — Factorise — common factor</li>
-      <li><xref ref="lo-af-7" /> — Factorise quadratics (HL)</li>
-    </ul>
-  </objectives>
-
   <p>
     <term>Factorising</term> is the reverse of expanding. We write an expression as a product of factors.
   </p>
@@ -28,6 +20,10 @@
 
   <exercises xml:id="exs-factorising">
     <title>Exercises</title>
+    <introduction><p>For more practice on the same pattern, use the
+      <url href="https://ronandownes.github.io/worksheets/">worksheet builder</url>.
+      When you are ready for a fresh question, choose one from the
+      <url href="https://ronandownes.github.io/pastpapers/topics.html#factorising">Junior Cycle factorising questions</url>.</p></introduction>
 
     <exercise xml:id="ex-factorise-common">
       <statement><p>Factorise: <m>8x^2 - 12x</m></p></statement>

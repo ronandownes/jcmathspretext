@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="num-successor">
+  <title>Give the next number a name</title>
+  <p>You already know the move. Add one. The number you reach is the <term>successor</term>
+    of the number you started with. Nine is the successor of eight. Which number has eight as its successor?</p>
+  <p>A step back takes us to the <term>predecessor</term>. In this book the natural numbers start at one:
+    <m>\mathbb{N}=\{1,2,3,\ldots\}</m>. One is the starting number, so it has no predecessor in this set.
+    What is the predecessor of nine?</p>
+  <image source="counting-arrangements.png" width="90%"><description><p>Four dots in a row, four in a square,
+    and five in a square with a centre dot.</p></description></image>
+  <exercise xml:id="ex-move-or-add"><statement><p>Compare A, B and C. Which move gives you the successor?
+    What stayed the same in the other move?</p></statement>
+    <solution><p>Going from B to C adds one. Going from A to B rearranges the original four.</p></solution></exercise>
+</section>

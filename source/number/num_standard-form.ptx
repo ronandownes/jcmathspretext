@@ -2,14 +2,6 @@
 <section xml:id="num-standard-form">
   <title>Standard Form</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-n-15" /> — Express numbers in standard form</li>
-      <li><xref ref="lo-n-16" /> — Calculations in standard form</li>
-    </ul>
-  </objectives>
-
   <p>
     <term>Standard form</term> (scientific notation) writes a number as <m>a \times 10^n</m>
     where <m>1 \leq a \lt 10</m> and <m>n</m> is an integer.

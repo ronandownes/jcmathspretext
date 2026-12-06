@@ -2,15 +2,6 @@
 <section xml:id="af-sequences">
   <title>Sequences</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-af-17" /> — Linear patterns</li>
-      <li><xref ref="lo-af-18" /> — Arithmetic sequences — nth term</li>
-      <li><xref ref="lo-af-19" /> — Quadratic and geometric sequences (HL)</li>
-    </ul>
-  </objectives>
-
   <p>
     A <term>sequence</term> is an ordered list of numbers following a rule.
     An <term>arithmetic sequence</term> has a constant difference <m>d</m> between consecutive terms.

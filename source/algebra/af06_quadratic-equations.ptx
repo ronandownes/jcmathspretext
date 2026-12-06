@@ -2,14 +2,6 @@
 <section xml:id="af-quadratic-equations">
   <title>Quadratic Equations (HL)</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-af-14" /> — Solve quadratics by factorising (HL)</li>
-      <li><xref ref="lo-af-15" /> — Quadratic formula (HL)</li>
-    </ul>
-  </objectives>
-
   <p>
     A <term>quadratic equation</term> has the form <m>ax^2 + bx + c = 0</m>.
     It can have 0, 1, or 2 real solutions.

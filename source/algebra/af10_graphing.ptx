@@ -2,18 +2,6 @@
 <section xml:id="af-graphing">
   <title>Graphing Functions</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-af-24" /> — Graph linear functions</li>
-      <li><xref ref="lo-af-25" /> — Slope and intercept</li>
-      <li><xref ref="lo-af-26" /> — Graph quadratic functions (HL)</li>
-      <li><xref ref="lo-af-28" /> — Interpret graphs</li>
-      <li><xref ref="lo-af-29" /> — Graphs and stories</li>
-      <li><xref ref="lo-af-30" /> — Quantity and rate of change</li>
-    </ul>
-  </objectives>
-
   <p>
     A <term>linear function</term> has the form <m>y = mx + c</m>.
     The <term>slope</term> <m>m</m> gives the rate of change (steepness).

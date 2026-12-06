@@ -2,13 +2,10 @@
 <section xml:id="gt-slope">
   <title>Slope of a Line</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-gt-16" /> — Slope of a line</li>
-      <li><xref ref="lo-af-25" /> — Slope as rate of change</li>
-    </ul>
-  </objectives>
+  <p>From a point on squared paper, go two squares to the right and one up.
+    Mark that point. Repeat the move. Where do you think the next point will lie?
+    Use the <url href="https://ronandownes.github.io/apps/coordinate-geometry/slope/index.html">slope app</url>
+    to construct the line. What happens to its steepness if you double both steps?</p>
 
   <p>
     The <term>slope</term> (or gradient) of a line measures its steepness:

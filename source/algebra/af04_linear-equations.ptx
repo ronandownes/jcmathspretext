@@ -2,16 +2,6 @@
 <section xml:id="af-linear-equations">
   <title>Linear Equations</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-af-9" /> — Solve linear equations</li>
-      <li><xref ref="lo-af-10" /> — Unknown on both sides</li>
-      <li><xref ref="lo-af-11" /> — Brackets and fractions</li>
-      <li><xref ref="lo-af-12" /> — Form and solve equations</li>
-    </ul>
-  </objectives>
-
   <p>
     To solve a linear equation, perform the same operation on both sides to isolate the unknown.
     The goal is to get the variable alone on one side.

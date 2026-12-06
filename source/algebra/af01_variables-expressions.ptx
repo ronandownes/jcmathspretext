@@ -2,15 +2,6 @@
 <section xml:id="af-variables-expressions">
   <title>Variables, Expressions, and Evaluation</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-af-1" /> — Variables</li>
-      <li><xref ref="lo-af-2" /> — Evaluate expressions</li>
-      <li><xref ref="lo-af-3" /> — Simplify expressions</li>
-    </ul>
-  </objectives>
-
   <p>
     A <term>variable</term> is a letter used to represent a number. An <term>algebraic expression</term> combines variables, numbers, and operations.
   </p>

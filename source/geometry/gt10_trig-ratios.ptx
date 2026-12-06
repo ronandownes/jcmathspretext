@@ -2,13 +2,6 @@
 <section xml:id="gt-trig-ratios">
   <title>Trigonometric Ratios</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-gt-17" /> — Trigonometric ratios</li>
-    </ul>
-  </objectives>
-
   <p>
     In a right-angled triangle, label the sides relative to angle <m>\theta</m>:
     the <term>opposite</term> side faces <m>\theta</m>, the <term>adjacent</term> side is next to <m>\theta</m>, and the <term>hypotenuse</term> is always opposite the right angle.

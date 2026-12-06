@@ -2,13 +2,6 @@
 <section xml:id="gt-coordinates">
   <title>The Coordinate Plane</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-gt-13" /> — The coordinate plane</li>
-    </ul>
-  </objectives>
-
   <p>
     The coordinate plane uses two perpendicular axes: the horizontal <m>x</m>-axis and the vertical <m>y</m>-axis.
     They intersect at the <term>origin</term> <m>(0, 0)</m>.

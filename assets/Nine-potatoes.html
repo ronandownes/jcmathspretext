@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nine potatoes for dinner</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;color:#203a3b;background:#fffcf6;font:1.1rem/1.45 system-ui,sans-serif}
+main{width:min(100%,48rem);margin:auto;padding:clamp(.65rem,3vw,2rem)}
+h1{font:normal clamp(2rem,6vw,3rem)/1.1 Georgia,serif;margin:0 0 .7rem}p{margin:.5rem 0}
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:.75rem 0}
+figure{margin:0;text-align:center;padding:.3rem .4rem;border-radius:.65rem;background:#faf0df}
+figure+figure{background:#edf3f7}figcaption{font-size:.95rem;font-weight:650}svg{display:block;width:100%;height:auto;max-height:12rem}
+.controls{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.45rem 0}
+button{color:#25413c;background:white;border:1px solid #879c92;border-radius:.4rem;font:600 1rem system-ui;min-height:44px;padding:.4rem .8rem;cursor:pointer}
+.primary{color:white;background:#235e45;border-color:#235e45}button:focus-visible,summary:focus-visible{outline:3px solid #176197;outline-offset:3px}
+#prompt{font:1.2rem/1.35 Georgia,serif}details{margin-top:1rem}summary{cursor:pointer}blockquote{margin:.5rem 0 .5rem 1rem}
+#unit{background:#eef4eb;border-left:4px solid #46724e;padding:.55rem .85rem;margin:.8rem 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html.embedded body{background:white}html.embedded main{padding:.3rem}
+html.embedded header,html.embedded #unit,html.embedded details{display:none}
+@media(max-width:440px){body{font-size:1rem}.board{margin:.35rem 0}#prompt{font-size:1.05rem}}
+</style>
+<script>if(window.self!==window.top)document.documentElement.classList.add('embedded');</script>
+</head>
+<body><main>
+<header><h1>Nine potatoes for dinner</h1><p>One whole potato is on the table. We need nine for dinner. How many times will you add one?</p></header>
+<div class="board"><figure><figcaption>On the table</figcaption><svg id="potatoes" viewBox="0 0 300 154" role="img"></svg></figure>
+<figure><figcaption>On your page</figcaption><svg id="dots" viewBox="0 0 300 154" role="img"></svg></figure></div>
+<p id="prompt"></p><div class="controls">
+<button class="primary" id="add">Add one potato</button><button id="eight" hidden>Eight</button><button id="nine" hidden>Nine</button>
+<button id="move" hidden>Move the dots</button><button id="reset" hidden>Start again</button></div>
+<p id="status" role="status" class="sr"></p>
+<p id="unit"><strong>One is our unit.</strong> The first potato gives us one unit to count. Each dot stands for one whole potato.</p>
+<details id="rhyme" hidden><summary>The counting-out rhyme</summary><blockquote>One potato, two potato, three potato, four<br>Five potato, six potato, seven potato, more.</blockquote></details>
+</main><script>
+const byId=id=>document.getElementById(id);
+const words=['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine'];
+const scattered=[[53,28],[133,51],[222,29],[264,67],[120,90],[34,110],[198,101],[86,133],[230,134]];
+let count=1, solved=false, moved=false;
+function svgElement(tag, attrs, parent){
+  const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const [name,value] of Object.entries(attrs))el.setAttribute(name,value);
+  parent.appendChild(el);return el;
+}
+function draw(){
+  const potatoes=byId('potatoes'),dots=byId('dots');potatoes.replaceChildren();dots.replaceChildren();
+  for(let i=0;i<count;i++){
+    const x=65+85*(i%3),y=29+48*Math.floor(i/3);
+    const group=svgElement('g',{transform:'translate('+x+' '+y+') rotate('+[-12,8,-3,9,-7,11,4,8,-10][i]+')'},potatoes);
+    svgElement('path',{d:'M -21,-5 C -18,-16 2,-20 15,-12 C 27,-4 22,11 9,15 C -6,21 -25,13 -21,-5 Z',fill:'#d5a367',stroke:'#805936','stroke-width':2},group);
+    for(const [cx,cy] of [[-8,-4],[6,5],[11,-6]])svgElement('ellipse',{cx,cy,rx:1.6,ry:1.1,fill:'#885e37'},group);
+    const [cx,cy]=moved?scattered[i]:[x,y];svgElement('circle',{cx,cy,r:8,fill:'#194f71'},dots);
+  }
+  potatoes.setAttribute('aria-label',words[count]+(count===1?' whole potato':' whole potatoes'));
+  dots.setAttribute('aria-label',words[count]+(count===1?' dot':' dots'));
+}
+function update(message){
+  draw();const atGoal=count===9;
+  byId('add').hidden=atGoal;byId('eight').hidden=byId('nine').hidden=!atGoal||solved;
+  byId('move').hidden=byId('rhyme').hidden=!solved;byId('reset').hidden=count===1;
+  byId('prompt').textContent=message||(atGoal?'Nine potatoes. How many did you add?':count===1?'Here is the first potato. Add one more.':words[count]+' potatoes. One dot for each potato.');
+  byId('status').textContent=byId('prompt').textContent;
+}
+byId('add').onclick=()=>{if(count<9){count++;update();if(count===9)byId('eight').focus();}};
+byId('nine').onclick=()=>update('One potato was already on the table. How many more did you bring?');
+byId('eight').onclick=()=>{solved=true;update('Eight additions. You already had the first potato.');byId('move').focus();};
+byId('move').onclick=()=>{moved=!moved;update('The dots moved. Can you prove there are still nine?');};
+byId('reset').onclick=()=>{count=1;solved=moved=false;byId('rhyme').open=false;update();byId('add').focus();};
+update();
+</script></body></html>

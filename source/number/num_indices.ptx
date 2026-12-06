@@ -2,15 +2,6 @@
 <section xml:id="num-indices">
   <title>Index Notation and Rules</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-n-13" /> — Rules of indices</li>
-      <li><xref ref="lo-n-14" /> — Zero and negative indices</li>
-      <li><xref ref="lo-n-4" /> — Prime factorisation</li>
-    </ul>
-  </objectives>
-
   <p>
     Index notation: <m>a^n</m> means <m>a</m> multiplied by itself <m>n</m> times.
     For example, <m>2^5 = 2 \times 2 \times 2 \times 2 \times 2 = 32</m>.
