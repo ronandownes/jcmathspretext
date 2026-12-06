@@ -1,32 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <section xml:id="num-counting">
-  <title>Nine potatoes for dinner</title>
-  <p>One whole potato is on the table. We need nine for dinner.
-    How many times will you have to add one?</p>
-  <interactive xml:id="nine-potatoes-game" iframe="Nine-potatoes.html" width="100%" aspect="1.7:1">
-    <static><image source="potatoes-and-dots.png" width="93%"><description><p>One whole potato on the table and one dot on the page.</p></description></image></static>
-  </interactive>
-  <assemblage xml:id="one-is-our-unit">
-    <title>One is our unit</title>
-    <p>We single out the first potato. It gives us <m>1</m>. Here, one unit is one whole potato.
-      One dot on the page stands for that potato.</p>
-    <p>Start with one. Add one to get the next counting number. Repeat that step
-      and you can reach any counting number you name.</p>
-  </assemblage>
-  <p>For a full-screen game, <url href="external/Nine-potatoes.html">open the counter</url>.
-    You can also <url href="external/Nine-potatoes.ggb">open it in GeoGebra Classic</url>.</p>
-  <exercise xml:id="ex-counting-two-changes">
-    <statement><p>There are nine potatoes but you only added eight.
-      Where did the other one come from? If you wanted a hundred potatoes,
-      how many would you have to add to the first one?</p></statement>
-    <solution><p>The first potato was there before you started adding.
-      One plus eight gives nine. Starting with one, you need ninety-nine additions to reach a hundred.</p></solution>
-  </exercise>
-  <p>Move the dots. Can you convince a partner that the count stayed the same without
-    counting again? Match each potato to one dot and see whether anything is left over.</p>
-  <poem xml:id="one-potato-rhyme">
-    <title>A counting-out rhyme</title>
-    <stanza><line>One potato, two potato, three potato, four</line>
-      <line>Five potato, six potato, seven potato, more.</line></stanza>
-  </poem>
+  <title>Counting aloud</title>
+  <p>You learned to count before you learned to write numbers. One, two, three, four, five, and so on. Counting begins with things. It tells us how many things we have.</p>
+  <p>We will represent numbers with objects, pictures and words, without using digits just yet.</p>
+  <p>Start with one object. We call this our <em>unit</em>. It may seem simple, but understanding the unit is fundamental to understanding mathematics. Our first unit is a potato.</p>
+  <poem xml:id="one-potato-rhyme"><title>A counting-out rhyme</title><stanza><line>One potato, two potatoes, three potatoes, four</line><line>Five potatoes, six potatoes, seven potatoes, more.</line></stanza></poem>
+  <p>Construct a collection of potatoes. Count aloud as you add one potato at a time. Each new counting number is the <em>successor</em> of the previous one.</p>
+  <interactive xml:id="nine-potatoes-game" iframe="Counting-potatoes.html" width="100%" aspect="1.3:1"><static><image source="potatoes-and-dots.png" width="93%"><description><p>Potatoes and dots representing units.</p></description></image></static></interactive>
+  <p>Our table is full, but counting can continue. Now imagine that our plans have changed. We are not cooking dinner after all! Put the potatoes away, one at a time. Count backwards aloud. Each time you remove one unit you reach the <em>predecessor</em>. Stop when you reach one, our original unit.</p>
+  <assemblage xml:id="one-is-our-unit"><title>Properties of the natural numbers</title>
+  <p>The smallest natural number is one. There is no largest natural number. Every natural number has a successor. Every natural number except one has a predecessor. There is no natural number below one.</p>
+  <p>The natural numbers are bounded below but not bounded above. One is their minimum. They have no maximum.</p></assemblage>
+  <exercise xml:id="ex-counting-two-changes"><statement><p>Why does one have no predecessor among the natural numbers? Why can there never be a largest natural number?</p></statement><solution><p>One is the first counting number. Whatever natural number we name, adding one unit gives a larger natural number.</p></solution></exercise>
 </section>
