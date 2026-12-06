@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="first-steps-data">
+  <title>Descriptive statistics</title>
+  <section xml:id="first-steps-rainfall">
+    <title>Measuring rainfall</title>
+    <p>
+      <alert>What was the rainfall like at our local weather station over the last six published months?</alert>
+    </p>
+    <p>Pick your county and check a station. Which month was wettest? Which was driest? How much greater was the rainfall in the wettest month?</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#descriptive-statistics">Open the graph or diagram in the HTML book.</url>
+    </p>
+    <p>
+      <alert>Read the chart as a table</alert>
+    </p>
+    <p>The chart uses the latest six complete months available for all three stations. Met Éireann publishes station totals after the month ends; the dates above show exactly what’s included. Change county to compare the same months on the same scale.</p>
+    <p>
+      <alert>What was the rainfall like across Ireland?</alert>
+    </p>
+    <p>A station measures rainfall in one place. For Ireland as a whole, we need nationwide data. <url href="https://ronandownes.github.io/jcmaths/#ireland-rainfall-comparison">Try the Shannon versus Ireland example below</url>, which uses a separate six-month period where both series are available.</p>
+    <p>
+      <alert>What does the computer do? What do we do?</alert>
+    </p>
+    <p>We’ll learn to add readings and work out an average by hand on a small example. For a large dataset, the computer can do those sums. We decide what to combine, check that the dates and units match, and explain what the result tells us.</p>
+    <p>Try asking: “What was the average rainfall last month at the five weather stations nearest our school?” Add the five readings in millimetres and divide by five. That describes those five stations, not all of Ireland.</p>
+    <p>
+      <alert>How does the book get the readings?</alert>
+    </p>
+    <p>An <alert>API</alert> is a way for one program to ask another program for information. For this chart, a scheduled job downloads Met Éireann’s published station files, checks which months are complete, and saves the values in a smaller data file. The book reads that file and draws the chart.</p>
+    <p>Data © Met Éireann, <url href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</url>. Monthly station files: <url href="https://clidata.met.ie/cli/climate_data/webdata/mly518.csv">Shannon</url>, <url href="https://clidata.met.ie/cli/climate_data/webdata/mly1475.csv">Gurteen</url> and <url href="https://clidata.met.ie/cli/climate_data/webdata/mly2075.csv">Finner</url>.</p>
+    <p>
+      <alert>Rainfall: from Shannon to Ireland</alert>
+    </p>
+    <p>Descriptive statistics helps us describe what the data shows. Start with one weather station: Shannon Airport.</p>
+    <p>
+      <alert>What is aggregation?</alert>
+    </p>
+    <p>Aggregation means combining measurements into a summary. For a monthly total at one station, add the daily rainfall amounts. To describe Ireland, take an average across equal-sized grid cells. Adding rainfall depths from different locations would not tell you an average depth.</p>
+    <figure>
+      <caption>Shannon Airport · May–October 2025</caption>
+      <image source="first-steps/shannon-rainfall.png" width="82%">
+        <shortdescription>Shannon Airport: monthly rainfall in millimetres May: 55.8 millimetres; Jun: 70.8 millimetres; Jul: 99.3 millimetres; Aug: 63.5 millimetres; Sep: 125.4 millimetres; Oct: 109.7 millimetres.</shortdescription>
+      </image>
+    </figure>
+    <p>
+      <ol>
+        <li>
+          <p>Which month was wettest at Shannon Airport? How much rain fell there that month?</p>
+        </li>
+        <li>
+          <p>If you had to guess the wettest month across Ireland, which month would you pick? Give one reason.</p>
+        </li>
+        <li>
+          <p>Can you tell for certain from the Shannon chart alone? Explain.</p>
+        </li>
+      </ol>
+    </p>
+    <p>
+      <alert>Reveal the rainfall chart for Ireland</alert>
+    </p>
+    <figure>
+      <caption>Ireland · average across the rainfall grid · May–October 2025</caption>
+      <image source="first-steps/ireland-rainfall.png" width="82%">
+        <shortdescription>Ireland · average across the rainfall grid: monthly rainfall in millimetres May: 56.7 millimetres; Jun: 98.2 millimetres; Jul: 97.4 millimetres; Aug: 82.7 millimetres; Sep: 144.5 millimetres; Oct: 159.8 millimetres.</shortdescription>
+      </image>
+    </figure>
+    <p>The charts cover the same six months and use the same scale. Which month was wettest across Ireland? Does it match your guess?</p>
+    <p>
+      <alert>Check your reasoning</alert>
+    </p>
+    <p>Shannon was wettest in <alert>September (125.4 mm)</alert>. That was a reasonable guess based on the one station you had, but it wasn’t enough to know the national result. Across the Ireland grid, <alert>October (159.8 mm)</alert> was wettest. Not knowing yet was a valid answer.</p>
+    <p>
+      <alert>Try it:</alert> At Shannon, September was wetter than October. Across Ireland the order was reversed. Find both differences in millimetres.</p>
+    <p>
+      <alert>Read both charts as a table</alert>
+    </p>
+    <tabular>
+      <row>
+        <cell>Month</cell>
+        <cell>Shannon</cell>
+        <cell>Ireland</cell>
+      </row>
+      <row>
+        <cell>May</cell>
+        <cell>55.8</cell>
+        <cell>56.7</cell>
+      </row>
+      <row>
+        <cell>Jun</cell>
+        <cell>70.8</cell>
+        <cell>98.2</cell>
+      </row>
+      <row>
+        <cell>Jul</cell>
+        <cell>99.3</cell>
+        <cell>97.4</cell>
+      </row>
+      <row>
+        <cell>Aug</cell>
+        <cell>63.5</cell>
+        <cell>82.7</cell>
+      </row>
+      <row>
+        <cell>Sep</cell>
+        <cell>125.4</cell>
+        <cell>144.5</cell>
+      </row>
+      <row>
+        <cell>Oct</cell>
+        <cell>109.7</cell>
+        <cell>159.8</cell>
+      </row>
+    </tabular>
+    <p>Data © Met Éireann, <url href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</url>. <url href="https://data.gov.ie/dataset/shannon-airport-monthly-data">Shannon Airport monthly data</url> and <url href="https://clidata.met.ie/cli/grids/">national monthly rainfall grids</url>. Ireland values are the mean of the monthly totals across 70,091 one-kilometre grid cells, rounded to one decimal place. This pilot lesson is a fixed May–October 2025 snapshot.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#descriptive-statistics">Choose a weather station and explore the rainfall charts.</url>
+    </p>
+  </section>
+</chapter>

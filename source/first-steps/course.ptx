@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<part xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="first-steps-course">
+  <title>First Steps in Maths</title>
+  <xi:include href="number.ptx"/>
+  <xi:include href="algebra.ptx"/>
+  <xi:include href="statistics.ptx"/>
+  <xi:include href="gallery.ptx"/>
+  <xi:include href="outcomes.ptx"/>
+</part>

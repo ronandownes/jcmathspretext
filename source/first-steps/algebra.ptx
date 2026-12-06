@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="first-steps-algebra">
+  <title>Algebra</title>
+  <section xml:id="first-steps-equations">
+    <title>Starting with a simple equation</title>
+    <p>
+      <alert>Definition · Learn this</alert>
+    </p>
+    <p>An equation is a statement that two expressions have the same value.</p>
+    <p>7 + 2 = 9</p>
+    <p>Read it both ways: <alert>seven plus two has the same value as nine</alert>. That’s what the equals sign says. It doesn’t mean “the answer comes next”. Both sides have the same value.</p>
+    <p>
+      <alert>Generate an equation</alert>
+    </p>
+    <p>Write two different expressions with the same value. For example, <m>7 + 2 = 6 + 3</m>. Read it from right to left too.</p>
+    <p>
+      <alert>Interpret an equation</alert>
+    </p>
+    <p>In <m>x + 2 = 9</m>, the letter stands for a number. The equation tells you that this number plus 2 has the same value as 9. What could <m>x</m> be?</p>
+    <p>
+      <alert>Try it: 8 + 4 = □ + 5</alert>
+    </p>
+    <p>□ = 7</p>
+    <p>Both sides must be worth 12. Check the right side: 7 + 5 = 12.</p>
+    <p>
+      <alert>Where did algebra start?</alert>
+    </p>
+    <p>Algebra has no single starting date. Nearly four thousand years ago, Babylonian scribes were solving problems we’d now write as equations. In the ninth century, al-Khwārizmī wrote a book on solving equations. The word <em>algebra</em> comes from <em>al-jabr</em> in its title. The familiar <alert>=</alert> sign appeared much later, in Robert Recorde’s <em>The Whetstone of Witte</em> in 1557.</p>
+    <p>
+      <url href="https://mathshistory.st-andrews.ac.uk/HistTopics/History_overview/">Early equation-solving</url> · <url href="https://iiif.biblissima.fr/collections/manifest/c82517fd7af8de33e8c2ea47e3c1535808e6227c">Al-Khwārizmī manuscript</url> · <url href="https://mathshistory.st-andrews.ac.uk/Biographies/Recorde/">Recorde and the equals sign</url>
+    </p>
+    <p>
+      <url href="https://curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/">AF.2(c), Junior Cycle specification</url>: “use the concept of equality to generate and interpret equations”.</p>
+    <p>
+      <alert>Manipulating expressions: scale an equation</alert>
+    </p>
+    <p>When you multiply an expression by a positive number, multiply <alert>every term</alert>. For example, 3(2<m>x</m> + 4) = 6<m>x</m> + 12.</p>
+    <p>An equation has two sides. To triple the equation 2<m>x</m> + 4 = 10, triple <alert>both sides</alert>:</p>
+    <p>3(2<m>x</m> + 4) = 3 × 10  6<m>x</m> + 12 = 30</p>
+    <p>You can divide both sides by 3 to get back to the original equation. That’s why the scaled equation has exactly the same solutions.</p>
+    <p>Try it on your own: multiply 3<m>x</m> − 2 = 7 by 4. Which three terms change?</p>
+    <p>
+      <alert>Check your answer</alert>
+    </p>
+    <p>12<m>x</m> − 8 = 28. The −2 is multiplied by 4 as well, so it stays negative. Leaving the 7 unchanged would change the equation’s solution.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#simultaneous-equations">Next: two orders at the chipper →</url>
+    </p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#algebra-first">Open the worked examples and answer checks.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-simultaneous">
+    <title>Two orders at the chipper</title>
+    <p>A burger always costs the same, and so does a portion of chips. There are no meal deals. Let <m>b</m> be the price of a burger and <m>c</m> the price of a portion of chips, in euro.</p>
+    <p>
+      <alert>1. A bigger order isn’t always a new clue</alert>
+    </p>
+    <p>Two burgers and three portions of chips cost €17. Four burgers and six portions cost €34.</p>
+    <p>2<m>b</m> + 3<m>c</m> = 17  4<m>b</m> + 6<m>c</m> = 34</p>
+    <p>What can you work out from those bills? Make a guess before opening the check.</p>
+    <p>
+      <alert>Check: did doubling help?</alert>
+    </p>
+    <p>The second bill is just double the first. It gives no new information. We call these two equations <alert>linearly dependent</alert>: one is a multiple of the other. But the first bill gives limits: if prices can’t be negative, a burger costs at most €8.50, and a portion of chips at most €17 ÷ 3. On a graph of the two prices, the bills describe the same line. Its part in the non-negative quadrant is a line segment, not a single price pair. The endpoints would make one item free.</p>
+    <p>Guessing that the burger costs more is reasonable. Neither bill proves it.</p>
+    <p>
+      <alert>2. Same chips, one extra burger</alert>
+    </p>
+    <p>Instead, suppose three burgers and three portions of chips cost €21. Compare this with the €17 order. What changed?</p>
+    <p>
+      <alert>Check: subtract to eliminate</alert>
+    </p>
+    <p>These two equations are <alert>linearly independent</alert>: the second is not a scaled copy of the first. The chips cancel. The only difference is one burger, so it costs €21 − €17 = €4. Back in the first bill, two burgers cost €8. That leaves €9 for three portions of chips, or €3 each. On a graph the two different lines meet at the price pair (4, 3).</p>
+    <p>
+      <alert>Definition · Learn this</alert>
+    </p>
+    <p>A solution to simultaneous equations is a set of values that makes all the equations true at once.</p>
+    <p>
+      <alert>3. A swap: scale first, then add</alert>
+    </p>
+    <p>Here’s another pair of clues from the same chipper. Two burgers and one portion of chips cost €11. Now imagine a customer swaps two portions of chips for three burgers and pays €6 extra. Chips taken off the order count as negative quantities, not negative prices.</p>
+    <p>2<m>b</m> + <m>c</m> = 11  3<m>b</m> − 2<m>c</m> = 6</p>
+    <p>Which equation would you scale, by how much, and would you add or subtract? <url href="https://ronandownes.github.io/jcmaths/#scale-an-equation">Practise scaling an equation first.</url>
+    </p>
+    <p>
+      <alert>Check: scale, then add to eliminate</alert>
+    </p>
+    <p>Double the first equation to get 4<m>b</m> + 2<m>c</m> = 22. Add the swap equation. The +2<m>c</m> and −2<m>c</m> cancel. That gives 7<m>b</m> = 28, so <m>b</m> = 4. Substituting into 2<m>b</m> + <m>c</m> = 11 gives <m>c</m> = 3.</p>
+    <p>
+      <alert>Try it on your own: tickets to the match</alert>
+    </p>
+    <p>One adult ticket and one student ticket cost €12. At the ticket desk, swapping two student tickets for three adult tickets costs €16 extra. Find both ticket prices and explain why you added or subtracted the equations. Work on paper or explain your reasoning aloud.</p>
+    <p>
+      <alert>Hint</alert>
+    </p>
+    <p>Write the swap as three adult tickets minus two student tickets. How can you make a positive two in front of the student price in the other equation?</p>
+    <p>
+      <alert>Check your answer</alert>
+    </p>
+    <p>Double the first equation to get 2<m>a</m> + 2<m>s</m> = 24. Add 3<m>a</m> − 2<m>s</m> = 16 to get 5<m>a</m> = 40. An adult ticket is €8 and a student ticket is €4. Check: 3 × €8 − 2 × €4 = €16.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#simultaneous-equations">Open the worked examples and answer checks.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-quadratic-equations">
+    <title>Solving quadratic equations</title>
+    <p>Imagine the curve <m>y = 2x^2 + 7x + 5</m> has rubbed off the board. The horizontal line <m>y = 0</m> is still there. Where would you put the two crossing points before drawing the curve?</p>
+    <p>
+      <alert>Understand the problem</alert>
+    </p>
+    <p>Every point on the <em>x</em>-axis has height zero. A crossing point has coordinates <m>(x, 0)</m>. We need the values of <em>x</em> that make <m>2x^2 + 7x + 5 = 0</m>. These values are the <alert>roots</alert>.</p>
+    <p>
+      <alert>Make a plan</alert>
+    </p>
+    <p>Write the left-hand side as a product. Try <m>(2x + 5)(x + 1)</m>. The first terms give 2<em>x</em>², the constants give 5 and the two middle terms give 2<em>x</em> + 5<em>x</em> = 7<em>x</em>. So our equation is</p>
+    <p>
+      <me>(2x + 5)(x + 1) = 0.</me>
+    </p>
+    <p>
+      <alert>The zero-product rule</alert>
+    </p>
+    <p>If two real numbers multiply to zero, at least one of them must be zero. In symbols, <em>AB</em> = 0 exactly when <em>A</em> = 0 or <em>B</em> = 0 (or both).</p>
+    <p>
+      <alert>Carry out the plan</alert>
+    </p>
+    <p>Either bracket can make the product zero. Solve each small equation.</p>
+    <p>
+      <me>2x + 5 = 0 \Rightarrow 2x = -5 \Rightarrow x = \frac{-5}{2}</me>
+      <me>x + 1 = 0 \Rightarrow x = -1</me>
+    </p>
+    <p>
+      <alert>Transpose the constant, then divide by the coefficient of <em>x</em>.</alert> In the first bracket, subtract 5 from both sides, then divide both sides by 2. In general, <m>ax + b = 0</m> gives <m>x = \frac{-b}{a}</m> for <em>a</em> ≠ 0.</p>
+    <p>Both roots are negative. Draw the <em>y</em>-axis towards the right of the page to leave room on the left. Mark −5/2 halfway between −3 and −2, then mark −1. When <em>x</em> = 0, the original expression gives <em>y</em> = 5. Mark (0, 5). The positive coefficient of <em>x</em>² tells us the parabola opens upwards.</p>
+    <figure>
+      <caption>The two marked circles have height zero. The diamond is the y-intercept. The small square checks the curve between the roots.</caption>
+      <image source="first-steps/quadratic-intercepts.png" width="82%">
+        <shortdescription>Graph of y = 2x² + 7x + 5 The roots are −5/2 and −1. The y-intercept is (0, 5). The parabola opens upwards.</shortdescription>
+      </image>
+    </figure>
+    <p>
+      <alert>Look back</alert>
+    </p>
+    <p>At <em>x</em> = −5/2 the first bracket is zero. At <em>x</em> = −1 the second bracket is zero. At <em>x</em> = −2 the brackets are 1 and −1, so the curve passes through (−2, −1). Does your sketch dip below the axis there?</p>
+    <p>For two positive roots, leave more paper to the right of zero. For roots of opposite signs, leave room on both sides. The <em>y</em>-axis always represents <em>x</em> = 0.</p>
+    <p>
+      <alert>Try it on your own</alert>
+    </p>
+    <p>Solve <m>2x^2 + 5x + 2 = 0</m>. Sketch its graph and label all three intercepts. Where will you put the vertical axis on your paper?</p>
+    <p>
+      <alert>Check your sketch</alert>
+    </p>
+    <p>(2<em>x</em> + 1)(<em>x</em> + 2) = 0, so <em>x</em> = −1/2 or <em>x</em> = −2. The intercepts are (−2, 0), (−1/2, 0) and (0, 2). Both roots lie to the left of zero.</p>
+    <p>
+      <alert>Which quadratic has roots −5 and −1/2 and a y-intercept of 5?</alert>
+    </p>
+    <p>The factors are (<em>x</em> + 5) and (2<em>x</em> + 1). Expanding gives <m>2x^2 + 11x + 5</m>. Compare the middle term with the opening example.</p>
+    <p>
+      <url href="https://ronandownes.github.io/apps/algebra/solving-quadratic-equations/">Open the worked example and practice graphs</url>
+    </p>
+    <figure>
+      <caption>A worked graph and two banks of six questions.</caption>
+      <interactive iframe="https://ronandownes.github.io/apps/algebra/solving-quadratic-equations/" width="100%" aspect="4:5" xml:id="first-steps-quadratic-activity"/>
+    </figure>
+    <p>
+      <url href="https://ronandownes.github.io/apps/algebra/solving-quadratic-equations/Second-Year-Quadratics-LaTeX.zip">Download the editable LaTeX worksheet and solutions.</url>
+    </p>
+  </section>
+</chapter>

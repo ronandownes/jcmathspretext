@@ -16,7 +16,9 @@
     </p>
   </introduction>
 
-  <xi:include href="num_counting.ptx" />
+  <section xml:id="num-counting-reference"><title>Counting with a unit</title>
+    <p>Begin with <xref ref="num-counting"/>. In this book the natural numbers start at <m>1</m>.</p>
+  </section>
   <xi:include href="num_place-value.ptx" />
   <xi:include href="num_number-line.ptx" />
   <xi:include href="num_operations.ptx" />

@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="first-steps-outcomes">
+  <title>Learning outcomes</title>
+  <section xml:id="first-steps-outcome-algebra">
+    <title>Algebra and functions</title>
+    <p>
+      <alert>AF.1 Patterns and relationships</alert>
+    </p>
+    <p>Use tables, graphs, words or algebra to describe a pattern and distinguish types of change.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#af-1">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>AF.2 Variables and expressions</alert>
+    </p>
+    <p>Let letters stand for numbers, substitute values and use equality to make sense of equations.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#algebra-first">Open the first algebra lesson</url>.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#af-2">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>AF.3 Operate on expressions</alert>
+    </p>
+    <p>Simplify, expand, divide or factorise the forms specified for the course.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#scale-an-equation">Practise scaling expressions and equations</url>.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#af-3">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>AF.4 Solve equations and inequalities</alert>
+    </p>
+    <p>Use algebra, graphs and other strategies to solve the specified linear, quadratic and simultaneous equations and linear inequalities.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#solving-quadratic-equations">Solving quadratic equations</url>
+    </p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#af-4">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>AF.5 Build a quadratic from its roots</alert>
+    </p>
+    <p>Construct a quadratic equation when its integer roots are given.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#af-5">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>AF.6 Change the subject</alert>
+    </p>
+    <p>Rearrange a formula so the required variable is on its own.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#af-6">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>AF.7 Functions and graphs</alert>
+    </p>
+    <p>Interpret functions in different forms. Use graphs to estimate solutions and explain what the shape tells you.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#af-7">Open this outcome in the HTML book.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-outcome-unifying">
+    <title>Unifying strand</title>
+    <p>
+      <alert>U.1 Know the building blocks</alert>
+    </p>
+    <p>Explain the key ideas and methods in each strand.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-1">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.2 Choose and use a procedure</alert>
+    </p>
+    <p>Carry out the method accurately and choose it when it suits the problem.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-2">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.3 Understand equality</alert>
+    </p>
+    <p>Read an equals sign as a statement that both expressions have the same value.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-3">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.4 Switch representations</alert>
+    </p>
+    <p>Show the same idea with numbers, algebra, a graph, a physical model or words. Compare what each version makes visible.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-4">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.5 Connect mathematical ideas</alert>
+    </p>
+    <p>Spot links within a topic and across strands.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-5">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.6 Connect maths to the world</alert>
+    </p>
+    <p>Find where a mathematical idea helps explain something outside the classroom.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-6">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.7 Make sense of a problem</alert>
+    </p>
+    <p>Work out what is given, what is asked, and how to express the situation mathematically.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-7">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.8 Choose a way in</alert>
+    </p>
+    <p>Break a problem into smaller pieces and make useful assumptions when needed.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-8">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.9 Interpret an answer</alert>
+    </p>
+    <p>Return to the original question and explain what the result means.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-9">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.10 Check and compare solutions</alert>
+    </p>
+    <p>Check whether an answer is reasonable. Compare methods and explain what a model leaves out.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-10">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.11 Spot a pattern and conjecture</alert>
+    </p>
+    <p>Use particular examples to suggest a general rule.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-11">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.12 Build and test a proof</alert>
+    </p>
+    <p>Give reasons that hold in all cases, and check if someone else’s argument works.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-12">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>U.13 Communicate your maths</alert>
+    </p>
+    <p>Make your reasoning and conclusion clear using precise words and notation.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#u-13">Open this outcome in the HTML book.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-outcome-number">
+    <title>Number</title>
+    <p>
+      <alert>N.1 Numbers and operations</alert>
+    </p>
+    <p>Model and calculate with numbers. Use arithmetic and index rules; find factors, multiples and primes; round answers and work with standard form.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#n-1">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>N.2 Fractions, percentages and money</alert>
+    </p>
+    <p>Move between fractions, decimals and percentages. Apply ratio and proportion to money problems, including tax, interest and profit.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#n-2">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>N.3 Proportionality</alert>
+    </p>
+    <p>Decide whether an absolute or relative comparison helps. Use proportional reasoning in contexts such as exchange rates and speed.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#n-3">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>N.4 Number patterns</alert>
+    </p>
+    <p>Continue a pattern and compare how a table or graph shows it.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#n-4">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>N.5 Sets</alert>
+    </p>
+    <p>Describe sets by a list, a rule or a diagram. Use set notation to combine, compare or separate their elements.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#n-5">Open this outcome in the HTML book.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-outcome-geometry">
+    <title>Geometry and trigonometry</title>
+    <p>
+      <alert>GT.1 Units and time</alert>
+    </p>
+    <p>Choose suitable units and calculate with measurements and time.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#gt-1">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>GT.2 Shapes and solids</alert>
+    </p>
+    <p>Use scale and nets. Find perimeter, area, volume and surface area, including with composite figures.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#gt-2">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>GT.3 Constructions and proof</alert>
+    </p>
+    <p>Make the required constructions; use the relevant axioms, theorems and converses, and explain why geometric claims hold.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#gt-3">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>GT.4 Trigonometry</alert>
+    </p>
+    <p>Use sine, cosine and tangent in right-angled triangles. Work backwards from a ratio to an angle.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#gt-4">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>GT.5 Coordinate geometry</alert>
+    </p>
+    <p>Use coordinates, distances, midpoints, slopes and equations of lines to reason about points and line segments.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#gt-5">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>GT.6 Transformations</alert>
+    </p>
+    <p>Draw and recognise translations, rotations and reflections, and identify lines of symmetry.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#gt-6">Open this outcome in the HTML book.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-outcome-statistics">
+    <title>Statistics and probability</title>
+    <p>
+      <alert>SP.1 Sample spaces and counting</alert>
+    </p>
+    <p>List the possible outcomes systematically. Use trees or two-way tables where they fit, and multiply the choices across stages when the branch counts match.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#sp-1">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>SP.2 Probability and relative frequency</alert>
+    </p>
+    <p>Describe chances on a scale from 0 to 1. Count equally likely outcomes to find a probability, or use repeated trials to estimate it.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#sp-2">Open this outcome in the HTML book.</url>
+    </p>
+    <p>
+      <alert>SP.3 Statistical investigation</alert>
+    </p>
+    <p>Ask a statistical question, gather and classify data, choose displays and summaries, then interpret the results and their limitations.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#sp-3">Open this outcome in the HTML book.</url>
+    </p>
+  </section>
+</chapter>

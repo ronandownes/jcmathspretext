@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="first-steps-gallery">
+  <title>Question gallery</title>
+  <section xml:id="first-steps-gallery-1">
+    <title>Multiples and factors</title>
+    <exercise>
+      <title>When do the lights flash together?</title>
+      <statement>
+        <p>Two lights flash together at 09:00. One flashes every 18 seconds and the other every 24 seconds. How many times after 09:00 do they flash together in the next 5 minutes?</p>
+      </statement>
+      <hint>
+        <p>Find the first time they flash together again. Then list the multiples of that time up to 300 seconds.</p>
+      </hint>
+      <solution>
+        <p>The least common multiple of 18 and 24 is 72. Within 300 seconds they flash together at 72, 144, 216 and 288 seconds, four times.</p>
+      </solution>
+    </exercise>
+    <exercise>
+      <title>Make identical packs</title>
+      <statement>
+        <p>A club has 84 pencils and 126 pens. It uses all of them to make as many identical packs as possible. How many packs can it make, and how many pencils and pens go in each?</p>
+      </statement>
+      <hint>
+        <p>The number of packs must divide both 84 and 126. What is the greatest common factor?</p>
+      </hint>
+      <solution>
+        <p>84 = 2 × 42 and 126 = 3 × 42. A common factor must divide their difference, 42, so none can be larger. There are 42 packs, with 2 pencils and 3 pens in each.</p>
+      </solution>
+    </exercise>
+    <exercise>
+      <title>Three remainders</title>
+      <statement>
+        <p>A whole number between 50 and 80 leaves remainder 2 when divided by 3 and remainder 1 when divided by 5. It is also even. What is it?</p>
+      </statement>
+      <hint>
+        <p>List the even numbers between 50 and 80 that end in 1 or 6. Which leaves remainder 2 on division by 3?</p>
+      </hint>
+      <solution>
+        <p>The even candidates ending in 6 are 56, 66 and 76. Their remainders on division by 3 are 2, 0 and 1, respectively. So the number is 56.</p>
+      </solution>
+    </exercise>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#question-gallery">Open the interactive question gallery.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-gallery-2">
+    <title>Venn diagrams</title>
+    <exercise>
+      <title>Two clubs, one Venn diagram</title>
+      <statement>
+        <p>Of 38 pupils, 22 are in the music club, 19 are in the chess club, and 5 are in neither. How many belong to both clubs, and how many belong only to chess?</p>
+      </statement>
+      <hint>
+        <p>Draw two overlapping circles. How many distinct pupils are inside the circles?</p>
+      </hint>
+      <solution>
+        <p>33 pupils are in at least one club. Adding 22 and 19 gives 41 because the overlap was counted twice. Subtract 33 from 41 to get 8 in both clubs. Chess only is 19 − 8 = 11. Music only is 22 − 8 = 14.</p>
+      </solution>
+    </exercise>
+    <exercise>
+      <title>Exactly one activity</title>
+      <statement>
+        <p>A group of 42 students tried filming, editing or neither. 27 tried filming, 23 tried editing, and 6 tried neither. How many tried exactly one activity?</p>
+      </statement>
+      <hint>
+        <p>Find how many tried at least one. Then find the overlap before counting exactly one.</p>
+      </hint>
+      <solution>
+        <p>36 tried at least one. The overlap is 27 + 23 − 36 = 14. Of the 36 students, 14 tried both, so 22 tried exactly one. Filming only is 27 − 14 = 13 and editing only is 23 − 14 = 9.</p>
+      </solution>
+    </exercise>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#question-gallery">Open the interactive question gallery.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-gallery-3">
+    <title>Linear simultaneous equations</title>
+    <exercise>
+      <title>Two orders at the print shop</title>
+      <statement>
+        <p>Four posters and three badges cost €27. Two posters and five badges cost €24. Find the price of one poster and one badge.</p>
+      </statement>
+      <hint>
+        <p>Double the second equation so both orders contain four posters. What does subtracting leave?</p>
+      </hint>
+      <solution>
+        <p>Doubling the second gives 4 posters and 10 badges for €48. Subtract the first order: 7 badges cost €21, so each costs €3. The first order leaves €18 for 4 posters, or €4.50 each.</p>
+      </solution>
+    </exercise>
+    <exercise>
+      <title>Two bills or one clue?</title>
+      <statement>
+        <p>Three smoothies and two wraps cost €21. Six smoothies and four wraps cost €42. Then four smoothies without any wraps cost €12. After using all three bills, what is the price of each item?</p>
+      </statement>
+      <hint>
+        <p>The second bill is just double the first. Which bill gives you a price straightaway?</p>
+      </hint>
+      <solution>
+        <p>The third bill fixes the smoothie price at €3. In the first bill, three smoothies cost €9, leaving €12 for two wraps. Each wrap costs €6.</p>
+      </solution>
+    </exercise>
+    <exercise>
+      <title>Tickets and a refund</title>
+      <statement>
+        <p>One adult ticket and three child tickets cost €26. A customer switches two child tickets for three adult tickets and pays €34 extra. How much does each ticket cost?</p>
+      </statement>
+      <hint>
+        <p>Multiply the first equation by 2 and the second by 3. The child-ticket terms become +6c and −6c. What happens when you add the equations?</p>
+      </hint>
+      <solution>
+        <p>Let a be the adult price and c the child price. From a + 3c = 26 and 3a − 2c = 34, get 2a + 6c = 52 and 9a − 6c = 102. Add: 11a = 154, so a = 14. The first bill leaves €12 for three child tickets, so c = 4. An adult ticket costs €14 and a child ticket €4.</p>
+      </solution>
+    </exercise>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#question-gallery">Open the interactive question gallery.</url>
+    </p>
+  </section>
+</chapter>

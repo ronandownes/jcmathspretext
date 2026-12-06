@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="first-steps-number">
+  <title>Units, successors and natural numbers</title>
+  <introduction>
+    <p>This book is for everyone, especially students learning maths in Ireland. If you didn’t enjoy maths at school, you might find something here that makes you want to have another go.</p>
+    <p>You’ll count, move things around, make predictions and check them. You’ll use interactive activities and real data to investigate questions of your own.</p>
+    <p>Making maths easy to get into doesn’t mean taking out the reasoning. We’ll use plain language, give ideas their proper names and explain why methods work. If you’re aiming for Higher Level later on, that understanding is what you’ll build on.</p>
+    <p>
+      <alert>Let’s take our first steps. Let’s get to work.</alert>
+    </p>
+  </introduction>
+  <xi:include href="../number/num_counting.ptx"/>
+  <section xml:id="first-steps-successors">
+    <title>Successors and predecessors</title>
+    <p>
+      <alert>More on successors and predecessors</alert>
+    </p>
+    <p>
+      <alert>Successor</alert>
+    </p>
+    <p>
+      <alert>In plain English</alert>
+    </p>
+    <p>The one that comes next when you count.</p>
+    <p>
+      <alert>How to get it</alert>
+    </p>
+    <p>Add one. Don’t double what you have.</p>
+    <p>
+      <alert>Examples</alert>
+    </p>
+    <p> →  Five is the successor of four.</p>
+    <p> →  Three is the successor of two.</p>
+    <p>
+      <alert>Not an example</alert>
+    </p>
+    <p> →  Four isn’t the successor of two. You skipped three.</p>
+    <p>“Ten is the successor of eight.” False. Why? Eight plus one is nine. Ten is bigger, but it’s two steps away.</p>
+    <p>“Nine is the successor of ten.” False. Why? Nine is one less than ten. It’s the <em>predecessor</em> of ten.</p>
+    <p>What about one? One is our unit and first natural number. Its successor is two. It has no predecessor in our natural numbers, because zero is outside this set.</p>
+    <p>
+      <url href="https://ronandownes.github.io/apps/number/predecessor-successor/">Open the predecessor and successor app →</url>
+    </p>
+    <p>
+      <alert>Select every sentence that is false.</alert>
+    </p>
+    <p>
+      <ul>
+        <li>
+          <p>Five is the successor of four.</p>
+        </li>
+        <li>
+          <p>Eight is the successor of six.</p>
+        </li>
+        <li>
+          <p>Three is the successor of two.</p>
+        </li>
+        <li>
+          <p>Nine is the successor of ten.</p>
+        </li>
+      </ul>
+    </p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#potato-more">Open this activity and check your answers.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-tallies">
+    <title>Tallying</title>
+    <p>
+      <alert>Tallying: one mark for one thing</alert>
+    </p>
+    <p>Keep making the same <alert>vertical mark</alert>. When you reach the fifth, draw a <alert>rising diagonal stroke</alert> across the first four. Now five stands out and you can start a new group.</p>
+    <p>Try reaching ten. You’ll see two groups of five. Grouping by five makes tallies quick to read; in our usual place-value system it takes <em>ten</em> ones to make one ten.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#writing-numbers">Next: figures, digits and writing ten →</url>
+    </p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#tallying">Open this activity and check your answers.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-match">
+    <title>What do apples and oranges have in common?</title>
+    <p>
+      <alert>What do apples and oranges have in common?</alert>
+    </p>
+    <p>Match one apple to one orange. Is anything left over?</p>
+    <p>Nothing is left over. There are <alert>six</alert> in each group. The objects are different, but the <alert>number</alert> is the same.</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#unit-exercise">Open this activity and check your answers.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-digits">
+    <title>Figures and digits</title>
+    <p>
+      <alert>Figures and digits: how do we write a number?</alert>
+    </p>
+    <p>A <alert>number</alert> tells us how many. A <alert>numeral</alert> is a way of writing a number. We sometimes call these written symbols <em>figures</em>. The ten individual symbols in our usual system are called <alert>digits</alert>: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.</p>
+    <p>From one to nine, one digit does the job. The tally can keep going, but there’s no single digit for ten. So we put ten ones together to make <alert>one ten</alert> and write <alert>10</alert>. We use the digit 1 again, but its place has changed. The 0, called <alert>zero</alert> or <alert>nought</alert>, shows there are no loose ones.</p>
+    <p>Here are ten loose ones. Can we write them using the digits we already have?</p>
+    <p>
+      <alert>10 means one ten and zero ones left over.</alert> What do 11 and 12 mean?</p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#writing-numbers">Open this activity and check your answers.</url>
+    </p>
+  </section>
+  <section xml:id="first-steps-multiples">
+    <title>Multiples and factors</title>
+    <p>
+      <alert>Multiples and factors</alert>
+    </p>
+    <p>Instead of adding 1 each time, <alert>skip-count in threes</alert>:</p>
+    <p>3, 6, 9, 12, 15, …</p>
+    <p>Five groups of 3 make 15. Read the same fact two ways:</p>
+    <p>
+      <alert>Build it up.</alert> 15 is a <alert>multiple of 3</alert> because 3 × 5 = 15.</p>
+    <p>
+      <alert>Divide it back.</alert> 3 is a <alert>factor of 15</alert> because 15 ÷ 3 = 5 exactly. Nothing is left over.</p>
+    <p>
+      <alert>Definitions · Learn these</alert>
+    </p>
+    <p>A multiple of a counting number is a number you get by multiplying it by a counting number.</p>
+    <p>A factor of a counting number divides it with no remainder.</p>
+    <p>
+      <alert>1. Which sentence correctly flips “15 is a multiple of 3”?</alert>
+    </p>
+    <p>
+      <ul>
+        <li>
+          <p>15 is a factor of 3.</p>
+        </li>
+        <li>
+          <p>3 is a factor of 15.</p>
+        </li>
+        <li>
+          <p>3 is a multiple of 15.</p>
+        </li>
+      </ul>
+    </p>
+    <p>
+      <alert>Even and odd</alert>
+    </p>
+    <p>Skip-count in twos: <alert>2, 4, 6, 8, 10, …</alert>. These are multiples of 2. You can put them into pairs with nothing left over. We call them <alert>even</alert>.</p>
+    <p>For every other counting number, pairing leaves exactly one over: <alert>1, 3, 5, 7, 9, …</alert>. We call those <alert>odd</alert>. Every counting number goes in one group or the other.</p>
+    <p>
+      <alert>2. What does making pairs tell you about 13?</alert>
+    </p>
+    <p>
+      <ul>
+        <li>
+          <p>It’s even: 13 is a multiple of 2.</p>
+        </li>
+        <li>
+          <p>It’s even: you can make six pairs.</p>
+        </li>
+        <li>
+          <p>It’s odd: six full pairs leave one over.</p>
+        </li>
+      </ul>
+    </p>
+    <p>
+      <alert>Divide by 3: what’s left over?</alert>
+    </p>
+    <p>Make groups of 3 instead of pairs. What can be left over? It can be <alert>0, 1 or 2</alert>. If 3 are left, you can make another full group.</p>
+    <tabular>
+      <row>
+        <cell>What’s left?</cell>
+        <cell>Counting numbers</cell>
+        <cell>Example</cell>
+      </row>
+      <row>
+        <cell>No remainder</cell>
+        <cell>3, 6, 9, 12, 15</cell>
+        <cell>9 = 3 × 3</cell>
+      </row>
+      <row>
+        <cell>One left over</cell>
+        <cell>1, 4, 7, 10, 13</cell>
+        <cell>10 = 3 × 3 + 1</cell>
+      </row>
+      <row>
+        <cell>Two left over</cell>
+        <cell>2, 5, 8, 11, 14</cell>
+        <cell>11 = 3 × 3 + 2</cell>
+      </row>
+    </tabular>
+    <p>
+      <alert>4, 7 and 10</alert> really do have something in common: each leaves <alert>1</alert> when divided by 3. Just like <alert>3, 6 and 9</alert>, they go up in threes, but they start in a different place. Adding 3 makes one more full group without changing the leftovers.</p>
+    <p>
+      <alert>Independent check</alert>
+    </p>
+    <p>On paper first: write 17 as full groups of 3 and a remainder. Then predict the remainder for 20 <alert>without dividing again</alert>. Choose your answer only after you’ve written why.</p>
+    <p>
+      <alert>3. Start at 17 and keep adding 3. What do all the numbers have in common?</alert>
+    </p>
+    <p>
+      <ul>
+        <li>
+          <p>They all leave 2 when divided by 3.</p>
+        </li>
+        <li>
+          <p>They are all multiples of 3.</p>
+        </li>
+        <li>
+          <p>They are all odd.</p>
+        </li>
+      </ul>
+    </p>
+    <p>
+      <url href="https://ronandownes.github.io/jcmaths/#multiples-and-factors">Open this activity and check your answers.</url>
+    </p>
+  </section>
+</chapter>

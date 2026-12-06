@@ -1,21 +1,90 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<section xml:id="num-counting">
-  <title>Counting and Natural Numbers</title>
-
+<?xml version='1.0' encoding='UTF-8'?>
+<section xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="num-counting">
+  <title>Counting with one potato</title>
   <p>
-    Natural numbers are the numbers we use for counting: 1, 2, 3, 4, 5, ...
+    <alert>Learning intention</alert> Count a collection one unit at a time, forwards and backwards.</p>
+  <p>
+    <alert>Counting begins with things.</alert> Imagine a potato on the kitchen table. Counting tells us how many things we have. Today our unit is <em>one potato</em>. A large potato counts as one. A small potato counts as one too.</p>
+  <p>
+    <alert>One potato</alert>
+  </p>
+  <p>Say the words before writing any numerals. Tap the table to put down a potato. Watch the word above it change each time.</p>
+  <figure>
+    <caption>Add single potatoes, count backwards, or play the counting film.</caption>
+    <interactive iframe="https://ronandownes.github.io/jcmaths/?activity=potatoes#successor" width="100%" aspect="4:5" xml:id="first-steps-potato-activity">
+      <static>
+        <image source="first-steps/unit-potato.png" width="65%">
+          <shortdescription>One potato on the table. Each additional potato is one more unit.</shortdescription>
+        </image>
+      </static>
+    </interactive>
+  </figure>
+  <p>
+    <url href="https://ronandownes.github.io/jcmaths/?activity=potatoes#successor">Open the unit potato clicker and its six-question quiz.</url>
+  </p>
+  <p>“One potato, two potatoes, three potatoes, four. Five potatoes, six potatoes, seven potatoes, more.” What comes after seven? Eight potatoes. Nine potatoes. Ten potatoes. Keep the rhythm going through twelve, fifteen and twenty.</p>
+  <p>When you add one, the next counting word names the <alert>successor</alert>. Think of the person who comes next in line to the throne. With counting numbers, there is exactly one step between a number and its successor.</p>
+  <p>
+    <alert>We’ve changed our minds about dinner</alert>
+  </p>
+  <p>We’ll cook another day. Take the potatoes away one by one. Say the words as you go: twenty, nineteen, eighteen, seventeen… Each step takes you to the <alert>predecessor</alert>, one less than where you started.</p>
+  <p>
+    <alert>Stop at one.</alert> Leave that last potato on the table. One is our unit. We can make every other counting number by adding one again. In the counting numbers used in this book, one has no predecessor.</p>
+  <p>
+    <m>\mathbb N=\{1,2,3,\ldots\}</m>
   </p>
   <p>
-    The question of whether 0 is a natural number is interesting.
-    Historically, counting started at 1. But in modern mathematics, including 0 is often convenient.
+    <alert>When counting in fives, what follows twenty?</alert>
   </p>
+  <p>In the natural numbers, the successor of twenty is twenty-one. In the sequence five, ten, fifteen, twenty, … the next <alert>multiple of five</alert> is twenty-five.</p>
+  <exercise>
+    <statement>
+      <p>A small potato and a large potato are on the table. How many units?</p>
+    </statement>
+    <answer>
+      <p>Two. Each potato is one unit, whatever its size.</p>
+    </answer>
+  </exercise>
+  <exercise>
+    <statement>
+      <p>You add one potato to seven. Which word comes next?</p>
+    </statement>
+    <answer>
+      <p>Eight. Eight is the successor of seven.</p>
+    </answer>
+  </exercise>
+  <exercise>
+    <statement>
+      <p>You take one potato away from twelve. How many remain?</p>
+    </statement>
+    <answer>
+      <p>Eleven. Eleven is the predecessor of twelve.</p>
+    </answer>
+  </exercise>
+  <exercise>
+    <statement>
+      <p>Which word follows nineteen when you count forwards?</p>
+    </statement>
+    <answer>
+      <p>Twenty. One more than nineteen is twenty.</p>
+    </answer>
+  </exercise>
+  <exercise>
+    <statement>
+      <p>Counting backwards from three, what do you say next?</p>
+    </statement>
+    <answer>
+      <p>Two. Three, two, one. Each step takes away one unit.</p>
+    </answer>
+  </exercise>
+  <exercise>
+    <statement>
+      <p>You have one potato in our counting activity. What happens when you reach one?</p>
+    </statement>
+    <answer>
+      <p>Leave the unit on the table. One is the first natural number in this book. It has no predecessor in this set.</p>
+    </answer>
+  </exercise>
   <p>
-    Some mathematicians write: <m>\mathbb{N} = \{1, 2, 3, \ldots\}</m>
-  </p>
-  <p>
-    Others write: <m>\mathbb{N} = \{0, 1, 2, 3, \ldots\}</m>
-  </p>
-  <p>
-    Both are used. In this book, we will use the second version because 0 appears naturally in many situations.
-  </p>
+    <em>Our convention. </em>In this book the counting numbers are <m>\mathbb{N}=\{1,2,3,\ldots\}</m>. Some books include zero in their definition of the natural numbers.</p>
 </section>

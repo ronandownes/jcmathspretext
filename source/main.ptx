@@ -4,9 +4,11 @@
   <xi:include href="./docinfo.ptx" />
 
   <book xml:id="jcmaths">
-    <title>JC Mathematics</title>
+    <title>First Steps in Maths</title>
 
     <xi:include href="./frontmatter.ptx" />
+
+    <xi:include href="./first-steps/course.ptx" />
 
     <xi:include href="./curriculum/curriculum-guide.ptx" />
 
