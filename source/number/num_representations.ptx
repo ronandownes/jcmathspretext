@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="num-representations">
+  <title>How will you record the count?</title>
+  <p>Say the next few numbers aloud: nine, ten, eleven, twelve. You can keep speaking.
+    Now imagine you have to leave a written record. What will you put on the page when you reach ten?</p>
+  <p><em>Dots.</em> Leave one dot on the page for each potato. You can always draw another.</p>
+  <p><em>Tallies.</em> Make one stroke for each potato. Cross each group of four strokes with the fifth.
+    At nine you have one complete group and four extra strokes. Where will the next stroke go?</p>
+  <p><em>Roman numerals.</em> Start with just two symbols. I stands for one and V stands for five.
+    In IV, the I comes before the V: take one from five. In VI, the I comes after the V: add one to five.
+    The symbol I still stands for one in each case. Its position tells you what to do with that one.</p>
+  <exercise xml:id="roman-numeral-check">
+    <statement><p>Here is one new symbol: X stands for ten. Which of IX and XI would you write beside
+      our nine potatoes? Explain what happens to the one. What number does the other numeral represent?</p></statement>
+    <solution><p>IX is nine because one comes before ten and is subtracted. XI is eleven because one comes
+      after ten and is added. Neither symbol changes its own value.</p></solution>
+  </exercise>
+  <p>When you need them, the other familiar Roman symbols are L for fifty, C for a hundred,
+    D for five hundred and M for a thousand.</p>
+  <p><em>Decimal numerals.</em> Write the digit 9 for dinner’s nine potatoes.
+    Another potato arrives. Dots and tallies can take another mark.
+    Can you record the new total with the digits we already use?
+    We return to that question in <xref ref="num-place-value"/>.</p>
+
+  <exercise xml:id="ex-who-gets-more">
+    <statement><p>Use <xref ref="one-potato-rhyme">the counting-out rhyme</xref>. Four players, A, B, C and D, sit in a circle. Start on A.
+      Point once for each number word and once for <q>more</q>. Who gets <q>more</q>?
+      Predict what happens if B starts instead.</p></statement>
+    <solution><p>There are eight beats. Starting on A gives A, B, C, D twice, so D gets
+      <q>more</q>. Starting on B moves the whole pattern along one seat, so A gets <q>more</q>.</p></solution>
+  </exercise>
+</section>

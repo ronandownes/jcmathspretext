@@ -2,15 +2,10 @@
 <section xml:id="sp-graphs-charts">
   <title>Graphical Displays</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-sp-13" /> — Choose appropriate displays</li>
-      <li><xref ref="lo-sp-14" /> — Draw statistical graphs</li>
-      <li><xref ref="lo-sp-17" /> — Interpret graphical summaries</li>
-      <li><xref ref="lo-sp-18" /> — Evaluate displays</li>
-    </ul>
-  </objectives>
+  <p>Open the <url href="https://ronandownes.github.io/jcmaths/#ireland-rainfall-comparison">Shannon and Ireland rainfall charts</url>.
+    Choose a month when Shannon was wetter than the national average.
+    Read both values, give the units and work out the difference.
+    How would you show that difference to someone who has never seen the data?</p>
 
   <p>
     Choosing the right display depends on the type of data and the story you want to tell:

@@ -2,16 +2,6 @@
 <section xml:id="gt-transformations">
   <title>Translations, Reflections, Rotations, and Enlargements</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-gt-20" /> — Transformations</li>
-      <li><xref ref="lo-gt-21" /> — Axes of symmetry</li>
-      <li><xref ref="lo-gt-22" /> — Enlargements</li>
-      <li><xref ref="lo-gt-23" /> — Enlargement and area</li>
-    </ul>
-  </objectives>
-
   <p>
     A <term>translation</term> slides every point by the same vector <m>\binom{a}{b}</m>.
   </p>

@@ -2,14 +2,6 @@
 <section xml:id="gt-pythagoras">
   <title>Pythagoras' Theorem (HL)</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-gt-9" /> — Pythagoras' theorem</li>
-      <li><xref ref="lo-gt-10" /> — Converse of Pythagoras</li>
-    </ul>
-  </objectives>
-
   <p>
     In a right-angled triangle with hypotenuse <m>c</m> and legs <m>a</m> and <m>b</m>:
     <me>a^2 + b^2 = c^2</me>

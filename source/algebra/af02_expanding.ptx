@@ -2,15 +2,6 @@
 <section xml:id="af-expanding">
   <title>Expanding Brackets</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-af-4" /> — Expand brackets</li>
-      <li><xref ref="lo-af-5" /> — Expand binomials</li>
-      <li><xref ref="lo-af-8" /> — Rearrange formulae</li>
-    </ul>
-  </objectives>
-
   <p>
     To expand a single bracket: multiply every term inside by the term outside.
     <me>a(b + c) = ab + ac</me>

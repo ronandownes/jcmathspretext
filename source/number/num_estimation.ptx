@@ -2,15 +2,6 @@
 <section xml:id="num-estimation">
   <title>Rounding and Estimation</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-n-17" /> — Rounding and accuracy</li>
-      <li><xref ref="lo-n-18" /> — Estimation</li>
-      <li><xref ref="lo-u-4" /> — Use estimation to predict or check results</li>
-    </ul>
-  </objectives>
-
   <p>
     Rounding means approximating a number to a given degree of accuracy.
     Round to <m>n</m> decimal places by looking at the <m>(n+1)</m>th decimal: round up if 5 or more, round down otherwise.

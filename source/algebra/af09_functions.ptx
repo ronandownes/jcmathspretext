@@ -2,16 +2,6 @@
 <section xml:id="af-functions">
   <title>Functions</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-af-20" /> — Functions — definition</li>
-      <li><xref ref="lo-af-21" /> — Function notation</li>
-      <li><xref ref="lo-af-22" /> — Represent functions</li>
-      <li><xref ref="lo-af-23" /> — Inputs and outputs</li>
-    </ul>
-  </objectives>
-
   <p>
     A <term>function</term> is a rule that assigns exactly one output to each input.
     We write <m>f(x)</m> to mean the output of function <m>f</m> when the input is <m>x</m>.

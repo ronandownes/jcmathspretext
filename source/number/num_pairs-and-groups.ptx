@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="num-pairs-and-groups">
+  <title>What happens when we count in groups?</title>
+  <p>Draw eight dots and ring them in pairs. Add a ninth dot. What can you tell about nine
+    without counting again? Add a tenth. A counting number is <term>even</term> if every dot
+    can have a partner. It is <term>odd</term> if one is left over.</p>
+  <p>Now make groups of three. Count the dots as you add each group:
+    <m>3,6,9,12,15</m>. You have made five threes. Read that picture in both directions.
+    Fifteen is a <term>multiple</term> of three. Three is a <term>factor</term> of fifteen.
+    Which part of the picture tells you that the division is exact?</p>
+  <p>Mark the multiples of three and the multiples of five.
+    Predict the first positive number you will mark twice, then
+    <url href="https://ronandownes.github.io/apps/apps/number/skip-counting-lcm/index.html">test it by skip-counting</url>.
+    Could you get the same answer by starting with the fives?</p>
+  <exercise xml:id="ex-groups-seventeen">
+    <statement><p>Make groups of three from seventeen dots. How many are left over?
+      Predict the remainder for twenty before you draw anything. Explain your prediction.</p></statement>
+    <solution><p>Seventeen gives five groups of three and two left over.
+      Adding three makes one more full group, so twenty also leaves two over.</p></solution>
+  </exercise>
+  <p>For another example, choose Multiples or Factors in the
+    <url href="https://ronandownes.github.io/jcmaths/#question-gallery">question gallery</url>.</p>
+  <p>Write the numbers from one to twelve on slips of paper. Put even numbers inside one loop
+    and multiples of three inside another. Where do six and twelve belong? Make the loops
+    overlap so that each slip has a place. Write a number outside both loops and explain why it belongs there.</p>
+  <p>Now let <m>k</m> stand for the number of full groups of three. How would you describe
+    all the numbers in the second loop? What could <m>3k+1</m> describe?
+    Follow that idea into <xref ref="af-variables-expressions">algebraic expressions</xref>.</p>
+</section>

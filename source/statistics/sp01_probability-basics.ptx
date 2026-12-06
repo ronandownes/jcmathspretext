@@ -2,18 +2,6 @@
 <section xml:id="sp-probability-basics">
   <title>Probability Basics</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-sp-1" /> — List outcomes</li>
-      <li><xref ref="lo-sp-2" /> — Probability scale</li>
-      <li><xref ref="lo-sp-3" /> — Experimental probability</li>
-      <li><xref ref="lo-sp-4" /> — Long-run relative frequency</li>
-      <li><xref ref="lo-sp-5" /> — Calculate probability</li>
-      <li><xref ref="lo-sp-6" /> — Practical probability</li>
-    </ul>
-  </objectives>
-
   <p>
     The <term>probability</term> of an event is:
     <me>P(\text{event}) = \frac{\text{number of favourable outcomes}}{\text{total number of equally likely outcomes}}</me>

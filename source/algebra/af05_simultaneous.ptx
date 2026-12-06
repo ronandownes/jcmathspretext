@@ -2,13 +2,11 @@
 <section xml:id="af-simultaneous">
   <title>Simultaneous Equations</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-af-13" /> — Simultaneous equations</li>
-      <li><xref ref="lo-af-27" /> — Use graphs to solve equations</li>
-    </ul>
-  </objectives>
+  <p>Two burgers and three portions of chips cost <m>17</m> euro.
+    Three burgers and three portions cost <m>21</m> euro. What stayed the same?
+    What changed? Find the price of a burger before you give either price a letter.
+    <url href="https://ronandownes.github.io/jcmaths/#simultaneous-equations">Compare the other orders at the chipper</url>.
+    Which pairs of bills give you two different lines on a graph?</p>
 
   <p>
     Two equations in two unknowns can be solved simultaneously — finding values of <m>x</m> and <m>y</m> that satisfy both.
@@ -39,11 +37,11 @@
           </md>
         </p>
       </statement>
-      <answer><p><m>x = 2, \; y = 3</m></p></answer>
-      <solution>
-        <p>From the second equation: <m>x = y + 1</m>. Substitute: <m>3(y+1) + 2y = 12 \Rightarrow 5y = 9 \Rightarrow y = 1.8</m>... </p>
-        <p>Alternatively, multiply equation 2 by 2: <m>2x - 2y = 2</m>. Add to equation 1: <m>5x = 14</m>... Let's use substitution properly: <m>x = y + 1</m>, <m>3(y+1) + 2y = 12</m>, <m>3y + 3 + 2y = 12</m>, <m>5y = 9</m>, <m>y = \frac{9}{5}</m>. Check values with the original numbers to verify.</p>
-      </solution>
+      <answer><p><m>x=\frac{14}{5},\quad y=\frac{9}{5}</m></p></answer>
+      <solution><p>Double the second equation to get <m>2x-2y=2</m>.
+        Adding this to the first gives <m>5x=14</m>. Hence <m>x=14/5</m>
+        and <m>y=x-1=9/5</m>.</p>
+        <p>Both checks work: <m>3(14/5)+2(9/5)=12</m> and <m>14/5-9/5=1</m>.</p></solution>
     </exercise>
 
     <exercise xml:id="ex-simult-word">

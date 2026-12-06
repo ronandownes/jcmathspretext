@@ -2,16 +2,6 @@
 <section xml:id="sp-data-collection">
   <title>Statistical Questions and Sampling</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-sp-9" /> — Statistical questions</li>
-      <li><xref ref="lo-sp-10" /> — Data collection</li>
-      <li><xref ref="lo-sp-11" /> — Avoiding bias</li>
-      <li><xref ref="lo-sp-12" /> — Generate or source data</li>
-    </ul>
-  </objectives>
-
   <p>
     A <term>statistical question</term> anticipates variability in the answer: "How tall are the students in this class?" is statistical; "How tall is Ronan?" is not.
   </p>

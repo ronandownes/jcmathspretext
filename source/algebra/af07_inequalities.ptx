@@ -2,13 +2,6 @@
 <section xml:id="af-inequalities">
   <title>Linear Inequalities</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-af-16" /> — Linear inequalities</li>
-    </ul>
-  </objectives>
-
   <p>
     An <term>inequality</term> uses <m>\lt</m>, <m>\leq</m>, <m>\gt</m>, or <m>\geq</m> instead of <m>=</m>.
     Solving it gives a <em>range</em> of values rather than a single solution.

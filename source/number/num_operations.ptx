@@ -2,15 +2,6 @@
 <section xml:id="num-operations" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Operations with Natural Numbers</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-n-2" /> — Represent operations on a number line</li>
-      <li><xref ref="lo-n-6" /> — Properties of arithmetic</li>
-      <li><xref ref="lo-u-3" /> — Select appropriate methods</li>
-    </ul>
-  </objectives>
-
   <introduction>
     <p>
       The four basic operations — addition, subtraction, multiplication, and division — are the foundation of all arithmetic.

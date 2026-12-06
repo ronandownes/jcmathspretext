@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="num-what-is-one"><title>One what?</title>
+  <p><em>Count buses.</em> Our school fills three buses for a trip. What counts as one?
+    One whole bus. On a number line, mark the possible positive counts at one, two, three and so on.</p>
+  <p><em>Measure a length.</em> Lay a pencil beside a ruler. Now one unit is one centimetre.
+    The tip can land between the eight- and nine-centimetre marks. We can measure part of a unit.</p>
+  <p><em>Measure a journey.</em> For the bus journey, we might choose a kilometre as our unit.
+    The journey can end between two whole kilometres. The question tells us which unit to use.</p>
+  <exercise xml:id="ex-bus-unit"><statement><p>The school hires four buses and one bus travels
+    four kilometres. What does one unit mean in each sentence? Which quantity could lie between four and five?</p></statement>
+    <solution><p>One bus is a whole vehicle. One kilometre is a unit of distance.
+      A distance can lie between four and five kilometres.</p></solution></exercise>
+</section>

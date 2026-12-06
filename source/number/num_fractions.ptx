@@ -2,14 +2,6 @@
 <section xml:id="num-fractions">
   <title>Fractions</title>
 
-  <objectives>
-    <title>Learning Outcomes</title>
-    <ul>
-      <li><xref ref="lo-n-8" /> — Fractions, decimals, percentages</li>
-      <li><xref ref="lo-n-6" /> — Properties of arithmetic</li>
-    </ul>
-  </objectives>
-
   <p>
     A fraction <m>\frac{a}{b}</m> represents <m>a</m> parts out of <m>b</m> equal parts.
     The number <m>a</m> is the <term>numerator</term>; <m>b</m> is the <term>denominator</term>.
