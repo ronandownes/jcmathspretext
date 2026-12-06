@@ -1,19 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ch-natural-numbers" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>First Steps in Maths</title>
-
-  <introduction>
-    <p>You learned to count before you learned to write numbers. Start at the kitchen table.
-      The first potato is already there.</p>
-  </introduction>
-
-  <xi:include href="num_counting.ptx" />
-  <xi:include href="num_representations.ptx" />
-  <xi:include href="num_successor.ptx" />
-  <xi:include href="num_what-is-one.ptx" />
-  <xi:include href="num_place-value.ptx" />
-  <xi:include href="num_pairs-and-groups.ptx" />
-  <xi:include href="num_number-line.ptx" />
-  <xi:include href="num_operations.ptx" />
-
+<title>Natural Numbers</title>
+<xi:include href="num_counting.ptx" />
+<xi:include href="num_representations.ptx" />
+<xi:include href="num_successor.ptx" />
+<xi:include href="num_what-is-one.ptx" />
+<xi:include href="num_place-value.ptx" />
+<xi:include href="num_pairs-and-groups.ptx" />
+<xi:include href="num_number-line.ptx" />
+<xi:include href="num_operations.ptx" />
 </chapter>
