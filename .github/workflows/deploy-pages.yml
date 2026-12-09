@@ -37,6 +37,9 @@ jobs:
       - name: Build web book
         run: python -m pretext build web
 
+      - name: Open the book on its series cover page
+        run: cp assets/series-entry.html output/web/index.html
+
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
