@@ -6,14 +6,11 @@
     <p>
       <alert>What was the rainfall like at our local weather station over the last six published months?</alert>
     </p>
-    <p>Pick your county and check a station. Which month was wettest? Which was driest? How much greater was the rainfall in the wettest month?</p>
-    <p>
-      <url href="https://ronandownes.github.io/jcmaths/#descriptive-statistics">Open the graph or diagram in the HTML book.</url>
-    </p>
-    <p>
-      <alert>Read the chart as a table</alert>
-    </p>
-    <p>The chart uses the latest six complete months available for all three stations. Met Éireann publishes station totals after the month ends; the dates above show exactly what’s included. Change county to compare the same months on the same scale.</p>
+    <p>Choose your county, a nearby station and the months you want to compare. Which month was wettest? How much more rain fell in that month than in the driest?</p>
+    <figure xml:id="first-steps-local-rainfall"><caption>Monthly rainfall at a station of your choice, in millimetres.</caption>
+      <interactive xml:id="first-steps-local-rainfall-app" iframe="https://ronandownes.github.io/apps/statistics/local-rainfall/" width="100%" aspect="1:1"/>
+    </figure>
+    <p><url href="https://ronandownes.github.io/apps/statistics/local-rainfall/">Open Local rainfall in Maths Apps</url>. Read the monthly figures beneath the chart to check your answer. A gap means that the station has no accepted total for that month.</p>
     <p>
       <alert>What was the rainfall like across Ireland?</alert>
     </p>
@@ -26,7 +23,7 @@
     <p>
       <alert>How does the book get the readings?</alert>
     </p>
-    <p>An <alert>API</alert> is a way for one program to ask another program for information. For this chart, a scheduled job downloads Met Éireann’s published station files, checks which months are complete, and saves the values in a smaller data file. The book reads that file and draws the chart.</p>
+    <p>An <alert>API</alert> is a way for one program to ask another program for information. The rainfall app uses Met Éireann’s published monthly station records. The Station CSV link below the chart opens the original readings for your chosen station.</p>
     <p>Data © Met Éireann, <url href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</url>. Monthly station files: <url href="https://clidata.met.ie/cli/climate_data/webdata/mly518.csv">Shannon</url>, <url href="https://clidata.met.ie/cli/climate_data/webdata/mly1475.csv">Gurteen</url> and <url href="https://clidata.met.ie/cli/climate_data/webdata/mly2075.csv">Finner</url>.</p>
     <p>
       <alert>Rainfall: from Shannon to Ireland</alert>
@@ -113,7 +110,7 @@
     </tabular>
     <p>Data © Met Éireann, <url href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</url>. <url href="https://data.gov.ie/dataset/shannon-airport-monthly-data">Shannon Airport monthly data</url> and <url href="https://clidata.met.ie/cli/grids/">national monthly rainfall grids</url>. Ireland values are the mean of the monthly totals across 70,091 one-kilometre grid cells, rounded to one decimal place. This pilot lesson is a fixed May–October 2025 snapshot.</p>
     <p>
-      <url href="https://ronandownes.github.io/jcmaths/#descriptive-statistics">Choose a weather station and explore the rainfall charts.</url>
+      <url href="https://ronandownes.github.io/apps/statistics/local-rainfall/">Choose a weather station and explore the rainfall charts.</url>
     </p>
   </section>
 </chapter>
