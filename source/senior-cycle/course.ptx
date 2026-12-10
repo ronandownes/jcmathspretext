@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<part xml:id="first-steps-senior-cycle">
+  <title>Leaving Certificate Maths</title>
+  <chapter xml:id="first-steps-senior-probability">
+    <title>Probability trees</title>
+    <introduction>
+      <p>Start with the <xref ref="first-steps-senior-two-kicks">two-kick question</xref>. It is useful at both levels. The <xref ref="first-steps-senior-probability-higher">Higher Level extension</xref> asks what changes when we are told part of the result.</p>
+    </introduction>
+    <section xml:id="first-steps-senior-two-kicks">
+      <title>Two kicks, exactly one score</title>
+      <p>A player scores on the first kick with probability <m>0.8</m>. On the second kick, the chance of scoring is <m>0.6</m> whether the first kick was scored or missed. What is the probability of exactly one score?</p>
+      <p><term>Exactly one</term> means one score and one miss. There are two ways it can happen. Multiply the branch probabilities along each complete path:</p>
+      <ul>
+        <li><p>Score first and miss second: <m>0.8\times 0.4=0.32</m>.</p></li>
+        <li><p>Miss first and score second: <m>0.2\times 0.6=0.12</m>.</p></li>
+      </ul>
+      <p>The player cannot follow both paths in the same pair of kicks. Since either path answers the question, add their probabilities: <m>0.32+0.12=0.44</m>, or <m>44\%</m>.</p>
+      <p>Try <url href="https://ronandownes.github.io/apps/probability/two-kicks/">the interactive tree</url>. Find both paths before showing the working.</p>
+    </section>
+    <section xml:id="first-steps-senior-probability-higher">
+      <title>Higher Level extension: given exactly one score</title>
+      <p>Now suppose we know that the player scored exactly once. What is the probability that the score came on the first kick?</p>
+      <p>The condition leaves only two paths. Of their total probability <m>0.44</m>, the path with a score on the first kick contributes <m>0.32</m>. So the conditional probability is <m>0.32/0.44=8/11</m>.</p>
+      <p>The denominator is not <m>1</m>. We are no longer considering every pair of kicks, only the pairs with exactly one score.</p>
+    </section>
+  </chapter>
+</part>
