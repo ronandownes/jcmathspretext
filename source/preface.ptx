@@ -1,8 +1,10 @@
 <preface xml:id="preface">
 <title>Preface</title>
+<p>There is more to learning maths than remembering a method. When you understand an idea deeply, you can explain why it works, see it in a different form and recognise when it can help you with a new problem. That is one of the joys of learning maths: ideas that once looked separate start to make sense together.</p>
+<p>The <xref ref="first-steps-course">Junior Cycle starting point</xref> builds the foundations. The <xref ref="first-steps-senior-cycle">Leaving Certificate part</xref> is beginning with probability. Start with the shared lesson; a Higher Level extension takes the same idea further.</p>
 
 <p>
-<em>JCMaths</em> was written with several goals in mind: to present mathematics as something understandable, connected, visual, and ultimately learnable by every student. The text is designed around the belief that mathematical skill develops through structured thinking, guided practice, reflection, and gradual independence.
+<em>First Steps in Maths</em> was written with several goals in mind: to present mathematics as something understandable, connected, visual, and ultimately learnable by every student. The text is designed around the belief that mathematical skill develops through structured thinking, guided practice, reflection, and gradual independence.
 </p>
 
 <p>
@@ -58,7 +60,7 @@ Technology is integrated throughout the text through links to Desmos, GeoGebra, 
 </li>
 
 <li>
-Many video explanations are provided directly by the author, Mr. Ronan Downs, modelling mathematics in the same way it is explored in the classroom: through questioning, experimentation, estimation, reflection, and continuous explanation of thought processes.
+Many video explanations are provided directly by the author, Mr. Ronan Downes, modelling mathematics in the same way it is explored in the classroom: through questioning, experimentation, estimation, reflection, and continuous explanation of thought processes.
 </li>
 
 <li>
@@ -98,7 +100,7 @@ I hope this book helps students not only to succeed in mathematics, but also to 
 
 <p>
 <author>
-<personname>Ronan Downs</personname>
+<personname>Ronan Downes</personname>
 </author>
 </p>
 
