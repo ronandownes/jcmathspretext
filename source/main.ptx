@@ -20,6 +20,8 @@
 
     <xi:include href="./statistics/statistics-strand.ptx" />
 
+    <xi:include href="./senior-cycle/course.ptx" />
+
     <xi:include href="./backmatter.ptx" />
 
   </book>
