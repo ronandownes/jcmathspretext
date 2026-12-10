@@ -136,6 +136,24 @@ var ptx_lunr_docs = [
   "body": " Multiples and factors   Multiples and factors   Instead of adding 1 each time, skip-count in threes :  3, 6, 9, 12, 15, …  Five groups of 3 make 15. Read the same fact two ways:   Build it up. 15 is a multiple of 3 because 3 × 5 = 15.   Divide it back. 3 is a factor of 15 because 15 ÷ 3 = 5 exactly. Nothing is left over.   Definitions · Learn these   A multiple of a counting number is a number you get by multiplying it by a counting number.  A factor of a counting number divides it with no remainder.   1. Which sentence correctly flips “15 is a multiple of 3”?      15 is a factor of 3.    3 is a factor of 15.    3 is a multiple of 15.      Even and odd   Skip-count in twos: 2, 4, 6, 8, 10, … . These are multiples of 2. You can put them into pairs with nothing left over. We call them even .  For every other counting number, pairing leaves exactly one over: 1, 3, 5, 7, 9, … . We call those odd . Every counting number goes in one group or the other.   2. What does making pairs tell you about 13?      It’s even: 13 is a multiple of 2.    It’s even: you can make six pairs.    It’s odd: six full pairs leave one over.      Divide by 3: what’s left over?   Make groups of 3 instead of pairs. What can be left over? It can be 0, 1 or 2 . If 3 are left, you can make another full group.    What’s left?  Counting numbers  Example    No remainder  3, 6, 9, 12, 15  9 = 3 × 3    One left over  1, 4, 7, 10, 13  10 = 3 × 3 + 1    Two left over  2, 5, 8, 11, 14  11 = 3 × 3 + 2     4, 7 and 10 really do have something in common: each leaves 1 when divided by 3. Just like 3, 6 and 9 , they go up in threes, but they start in a different place. Adding 3 makes one more full group without changing the leftovers.   Independent check   On paper first: write 17 as full groups of 3 and a remainder. Then predict the remainder for 20 without dividing again . Choose your answer only after you’ve written why.   3. Start at 17 and keep adding 3. What do all the numbers have in common?      They all leave 2 when divided by 3.    They are all multiples of 3.    They are all odd.      Open this activity and check your answers.   "
 },
 {
+  "id": "first-steps-sieve-out-the-primes",
+  "level": "1",
+  "url": "first-steps-sieve-out-the-primes.html",
+  "type": "Section",
+  "number": "1.7",
+  "title": "Sieve out the primes",
+  "body": " Sieve out the primes  A composite number can make a filled rectangle with at least two rows and two columns. For example, twelve makes three rows of four. A prime number has no such arrangement. One is the unit, neither prime nor composite.  Try it. Set one aside, then tap two and five. Why can you cross out whole columns? Tap ten to see how explains the pattern. Then try three and seven. Do they cross out whole columns too?  Open the sieve full screen .   Sieve out the primes (Sieve of Eratosthenes).    "
+},
+{
+  "id": "first-steps-sieve-figure",
+  "level": "2",
+  "url": "first-steps-sieve-out-the-primes.html#first-steps-sieve-figure",
+  "type": "Figure",
+  "number": "1.7.1",
+  "title": "",
+  "body": " Sieve out the primes (Sieve of Eratosthenes).   "
+},
+{
   "id": "first-steps-equations",
   "level": "1",
   "url": "first-steps-equations.html",
