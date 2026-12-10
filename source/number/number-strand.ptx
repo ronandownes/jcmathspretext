@@ -3,6 +3,7 @@
   <title>Number</title>
 
   <xi:include href="number-natural-numbers.ptx" />
+  <xi:include href="number-sets.ptx" />
   <xi:include href="number-integers.ptx" />
   <xi:include href="number-fractions-decimals-percentages.ptx" />
   <xi:include href="number-indices-standard-form.ptx" />

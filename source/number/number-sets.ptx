@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="ch-sets">
+  <title>Sets</title>
+  <section xml:id="sets-swap-the-sets">
+    <title>What changes when you swap the sets?</title>
+    <p>Let <m>A=\{1,2,3\}</m> and <m>B=\{3,4\}</m>. The number 3 belongs in the overlap. Where would you put 1, 2 and 4?</p>
+    <figure xml:id="fig-sets-symmetric-difference">
+      <caption>Shade the elements that belong to exactly one set.</caption>
+      <image source="sets/symmetric-difference.png" width="82%">
+        <shortdescription>Two overlapping circles labelled A and B. The shaded left crescent contains 1 and 2, the unshaded overlap contains 3, and the shaded right crescent contains 4. A vertical dashed mirror line bisects the overlap.</shortdescription>
+      </image>
+    </figure>
+    <p>Start in <m>A</m> and leave out anything also in <m>B</m>. You keep 1 and 2. This is <term>set difference</term>. Write <m>A\setminus B=\{1,2\}</m> and read it as <q><m>A</m> without <m>B</m>.</q> Swap the sets and you get <m>B\setminus A=\{4\}</m>. The starting set matters.</p>
+    <p>Start with the union and remove the overlap: <m>(A\cup B)\setminus(A\cap B)</m>. What is left? <em>Both</em> shaded pieces, <m>A\setminus B</m> and <m>B\setminus A</m>. You get <m>\{1,2,4\}</m>. On page 23 of the Log Tables, look under <q>Sets and logic</q> for the name <term>symmetric difference</term> and the shortcut symbol <m>\Delta</m>. Write <m>A\mathbin{\Delta}B</m> for the elements in exactly one of the two sets.</p>
+    <aside>
+      <title>Exposing the beauty of maths</title>
+      <p>Imagine folding the Venn diagram along the dashed line. The two shaded shapes fit on top of each other. Now leave each number where it is and swap the names <m>A</m> and <m>B</m>. Which numbers are still shaded? The same three: 1, 2 and 4.</p>
+    </aside>
+    <p>The shaded picture has <term>mirror symmetry</term>. For an operation, the word is <term>commutative</term> when swapping the two inputs always gives the same result. Try the swap on each row.</p>
+    <table xml:id="table-sets-swap">
+      <title>Swap <m>A</m> and <m>B</m></title>
+      <tabular top="minor" bottom="minor">
+        <row header="yes" bottom="minor"><cell>Operation</cell><cell>Start with <m>A</m></cell><cell>Start with <m>B</m></cell></row>
+        <row><cell>Union</cell><cell><m>A\cup B=\{1,2,3,4\}</m></cell><cell><m>B\cup A=\{1,2,3,4\}</m></cell></row>
+        <row><cell>Intersection</cell><cell><m>A\cap B=\{3\}</m></cell><cell><m>B\cap A=\{3\}</m></cell></row>
+        <row><cell>Symmetric difference</cell><cell><m>A\mathbin{\Delta}B=\{1,2,4\}</m></cell><cell><m>B\mathbin{\Delta}A=\{1,2,4\}</m></cell></row>
+        <row><cell>Difference</cell><cell><m>A\setminus B=\{1,2\}</m></cell><cell><m>B\setminus A=\{4\}</m></cell></row>
+      </tabular>
+    </table>
+    <p>“At least one”, “both” and “exactly one” make sense whichever set you name first. That is why union, intersection and symmetric difference are commutative. For ordinary difference, swapping the sets can change which elements you keep.</p>
+    <exercise xml:id="ex-sets-swap">
+      <statement><p>Try fresh sets <m>C=\{2,4,6\}</m> and <m>D=\{4,5,6\}</m>. Find <m>C\setminus D</m>, <m>D\setminus C</m> and <m>C\mathbin{\Delta}D</m>. Which numbers would you shade for <m>D\mathbin{\Delta}C</m>? Explain your choice.</p></statement>
+      <answer><p><m>C\setminus D=\{2\}</m>, <m>D\setminus C=\{5\}</m> and <m>C\mathbin{\Delta}D=\{2,5\}</m>. Swapping the sets still shades 2 and 5, since each belongs to exactly one set.</p></answer>
+    </exercise>
+  </section>
+</chapter>
