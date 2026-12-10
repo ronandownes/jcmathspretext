@@ -209,4 +209,14 @@
       <url href="https://ronandownes.github.io/jcmaths/#multiples-and-factors">Open this activity and check your answers.</url>
     </p>
   </section>
+  <section xml:id="first-steps-sieve-out-the-primes">
+    <title>Sieve out the primes</title>
+    <p>A composite number can make a filled rectangle with at least two rows and two columns. For example, twelve makes three rows of four. A prime number has no such arrangement. One is the unit, neither prime nor composite.</p>
+    <p><em>Try it.</em> Set one aside, then tap two and five. Why can you cross out whole columns? Tap ten to see how <m>2 \times 5 = 10</m> explains the pattern. Then try three and seven. Do they cross out whole columns too?</p>
+    <p><url href="https://ronandownes.github.io/apps/number/sieve-out-the-primes/">Open the sieve full screen</url>.</p>
+    <figure xml:id="first-steps-sieve-figure">
+      <caption>Sieve out the primes (Sieve of Eratosthenes).</caption>
+      <interactive xml:id="first-steps-sieve-app" iframe="https://ronandownes.github.io/apps/number/sieve-out-the-primes/" width="100%" aspect="4:5"/>
+    </figure>
+  </section>
 </chapter>
